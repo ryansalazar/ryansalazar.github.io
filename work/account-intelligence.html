@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=5">
+  <link rel="stylesheet" href="../styles.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -35,15 +35,29 @@
     </div>
 
     <article class="article wrap-narrow">
-      <h2>Problem</h2>
-      <p>Enterprise sellers drown in accounts and noise. Product telemetry, call transcripts, and deal-room context lived in different systems. Static account lists and generic “priority” scores didn’t answer the real question: <em>where should this rep spend time next, and why?</em></p>
+      <h2><span class="step">01</span>The business problem, and the bet</h2>
 
-      <h2>Approach</h2>
+      <p>Enterprise sellers own a lot of surface area: a full book of accounts, each at a different point in its lifecycle. The signal to act well was scattered across the CRM, product usage, finance and call notes. We had the metrics. What we were missing was the customer’s voice. Static account lists and generic priority scores didn’t answer the real question: <em>where should this rep spend time next, and why?</em></p>
+
+      <p>The bet was that a system could watch all of that and tell each rep, per account, what to work on next and why, grounded in real signals and not vibes.</p>
+
+      <h2><span class="step">02</span>Getting to alignment</h2>
+
       <ul>
-        <li><strong>Synthesis.</strong> Used language models to distill call transcripts and deal context into a short account brief, joined to structured GTM data and product telemetry, so a seller could skim it.</li>
-        <li><strong>Intent.</strong> For new product intent, where conversion history didn’t yet exist for clean ML, shipped transparent threshold and outlier engines first: explainable, tunable, and honest about what they weren’t.</li>
-        <li><strong>Recommendations.</strong> Generated next-best-action recommendations grounded in a library of seller jobs-to-be-done and the account’s own data. Each one names a strategic motion and phase and gives its reason, not a brittle micro-task, so guidance stays useful as accounts move.</li>
-        <li><strong>Signal purity.</strong> Kept GTM noise (sales activity alone) from contaminating pure product-intent signals when purity mattered for trust.</li>
+        <li><strong>Explainable first.</strong> For new product intent there was no conversion history to train a model on. We agreed to ship a transparent weighted score first, explainable and fast, and leave machine learning for later.</li>
+        <li><strong>The right grain.</strong> Recommendations sit at the level of motion and phase, the rep’s job to be done, not the individual task. Going too granular (“call this person Tuesday”) makes you confidently wrong.</li>
+        <li><strong>Vetted with the field.</strong> The first version went to Sales and RevOps for review, and we generated full books of business for strategic reps to react to before building further.</li>
+        <li><strong>Spend follows stability.</strong> The live scoring stage was designed and then deliberately deferred. We didn’t want to scale the cost until the content was stable.</li>
+      </ul>
+
+      <h2><span class="step">03</span>Building it</h2>
+
+      <ul>
+        <li><strong>Synthesis.</strong> Language models distill call transcripts, deal context and email into a short account brief, joined to structured GTM data and product telemetry, so a seller can skim it.</li>
+        <li><strong>Model choice by test.</strong> We benchmarked several models on real prompts. Only one handled our largest accounts without hitting context limits. Cost per call varied by more than an order of magnitude. One model returned no valid structured output at all while reporting success.</li>
+        <li><strong>One ledger, thin layers.</strong> A shared, role-agnostic ledger assembles every account’s signals. A thin layer per role turns them into recommendations, starting with account executives, so the heavy assembly is reusable.</li>
+        <li><strong>Intent.</strong> A product-fit score built only on product behavior: use of the features that matter for a product, and friction such as hitting a paywall or requesting an add-on. An account needs at least one deliberate user to qualify, and thresholds vary by segment.</li>
+        <li><strong>Rules that keep it trustworthy.</strong> Every recommendation cites the signal that fired it. Structured facts are the backbone. The AI-distilled context enriches the story but never, on its own, marks a deal step done. Expansion suggestions come from actual product-fit usage, minus what the account already owns.</li>
       </ul>
 
       <figure class="diagram">
@@ -76,8 +90,34 @@
         </div>
       </figure>
 
-      <h2>Outcome shape</h2>
-      <p>Moved teams from static account lists toward prioritized, explainable focus areas. The AI supports a seller’s judgment and shows its reasons; it doesn’t pretend to replace it.</p>
+      <h2><span class="step">04</span>Getting it to the people who use it</h2>
+
+      <ul>
+        <li><strong>In the tool they already use.</strong> Account intelligence reaches reps through the AI assistant they already use for account research, with a 90-day look-back on what matters for the account.</li>
+        <li><strong>Fresh enough.</strong> The data pipeline runs daily. Summarization runs less often, because it carries a cost of its own. When people asked for real time, my question back was what a one-day lag actually costs the rep.</li>
+        <li><strong>Headline plus detail.</strong> The field told us a yes/no flag wasn’t enough to feel confident in a customer conversation. The answer we proposed: keep the flag as the headline, and let people expand into what sits underneath it, which use cases, which teams, how many users, and the trend.</li>
+      </ul>
+
+      <h2><span class="step">05</span>What we heard, and what changed</h2>
+
+      <p>Teams moved from static account lists toward prioritized, explainable focus areas. The reps who reviewed it were direct about what was missing, and that feedback shaped the next round.</p>
+
+      <dl class="heard">
+        <dt>“Not incorrect, but the action is a bit vague.”</dt>
+        <dd>We looked at a finer grain. The data showed the real fix was better signal, not finer labels.</dd>
+        <dt>“Missing context. This account is in a budget freeze. I wouldn’t work it this week.”</dt>
+        <dd>The signal existed in the unstructured layer but wasn’t surfaced structurally. We proposed making commercial blockers a first-class field, so a freeze re-routes the recommendation toward protecting the renewal instead of pushing a dead deal.</dd>
+        <dt>“I have few accounts. I’d rather see expansion signal inside each account than a ranking.”</dt>
+        <dd>Added product whitespace and expansion context per account.</dd>
+      </dl>
+
+      <h2><span class="step">06</span>Honest limitations</h2>
+
+      <ul>
+        <li><strong>Only as good as the signal.</strong> Where CRM fields are unfilled, the system can’t be specific without guessing. So it stays at the phase level and doesn’t fake precision.</li>
+        <li><strong>Enrichment, not ground truth.</strong> The AI-distilled layer can be stale. Confidence is capped when a recommendation leans only on it.</li>
+        <li><strong>Not a forecast.</strong> It prioritizes and explains. The rep decides.</li>
+      </ul>
 
       <h2>Reusable pattern</h2>
       <p class="callout">When training data isn’t ready, ship a transparent deterministic engine. Narrative synthesis plus clear thresholds beats a black box no one trusts.</p>

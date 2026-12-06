@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Natural-language analytics people can trust — Ryan Feather Salazar</title>
-  <meta name="description" content="Putting an AI assistant on a semantic layer with agreed metrics, and measuring its answer quality before widening the audience.">
+  <meta name="description" content="Auditing how an AI analytics assistant actually gets its answers, and drawing the guardrails that make it safe to rely on.">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=5">
+  <link rel="stylesheet" href="../styles.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -29,22 +29,37 @@
       <div class="wrap-narrow">
         <p class="crumb"><a href="/">Home</a> / <a href="/work/">Work</a> / Natural-language analytics</p>
         <h1>Natural-language analytics people can trust</h1>
-        <p class="subtitle">Put an AI assistant on a semantic layer with agreed metrics, and measured its answer quality before widening the audience.</p>
+        <p class="subtitle">Audited how an AI assistant actually got its answers, then drew the guardrails that make it safe to rely on.</p>
         <p class="meta-line">AI · Self-serve analytics</p>
       </div>
     </div>
 
     <article class="article wrap-narrow">
-      <h2>Problem</h2>
-      <p>Business questions queued behind analysts. An AI assistant pointed straight at the warehouse will answer anything, but it guesses at joins and at what a metric means. A confident wrong number costs more trust than a slow right one, so the question was never whether the assistant could write a query. It was whether anyone could rely on the answer.</p>
+      <h2><span class="step">01</span>The business problem</h2>
 
-      <h2>Approach</h2>
+      <p>We had bet on AI tooling for non-technical people: ask a question in plain language, get an answer from the warehouse. The demand was real. People were already hacking their way to answers by exporting data and pasting it into a chat window, which is not great. The problem was trust. A confident wrong number costs more than a slow right one.</p>
+
+      <h2><span class="step">02</span>Getting to alignment</h2>
+
+      <p>There were real disagreements to settle before building more. These were my positions.</p>
+
       <ul>
-        <li><strong>Semantic layer.</strong> Defined entities, relationships, dimensions and metrics once, on top of the governed data models, so the assistant queries agreed definitions instead of raw tables.</li>
-        <li><strong>Business rules.</strong> Wrote down the rules a model can’t infer, such as which filters apply by default and which metric a term refers to, and kept them in the semantic layer itself.</li>
-        <li><strong>Verified queries.</strong> Paired each semantic model with verified question-and-query examples for the questions people ask most.</li>
-        <li><strong>Evaluation.</strong> Built golden datasets of questions with known answers and scored the assistant against them, with automated checks and an AI judge for the cases rules can’t check, both before release and on live usage.</li>
-        <li><strong>Team tooling.</strong> Applied the same pattern to the analytics team’s own AI agents: documented context and written procedures for recurring analyses.</li>
+        <li><strong>One engine.</strong> Keep a single engine for nearly all users, with sensitive data as the exception. That gives one place to fix things, and one surface where people and automated checks can see what exists.</li>
+        <li><strong>Semantic layer by default.</strong> Analytics doesn’t own the direct tool connections. So anything insight-related goes through the semantic layer we do own. Otherwise we end up reconciling outputs we can’t control, and that doesn’t scale.</li>
+        <li><strong>Two layers, on purpose.</strong> The BI tool and the AI assistant need different semantic layers today. Ideally there would be one. The reality is we need both, so invest in both, mindfully.</li>
+        <li><strong>Top-down focus.</strong> True self-serve for a whole company is a multi-year project of data clean-up and metric alignment. So start from what leadership wants stakeholders focused on, and serve that well.</li>
+        <li><strong>Freshness is usually a scapegoat.</strong> “I need real time” is only critical for a thin layer of data. Find out which data points those are before solving for it.</li>
+      </ul>
+
+      <h2><span class="step">03</span>Building it</h2>
+
+      <ul>
+        <li><strong>Semantic layer.</strong> Entities, relationships and metrics defined once on top of the governed data models, with the business rules a model can’t infer and verified question-and-query examples for what people ask most.</li>
+        <li><strong>The audit.</strong> I sat in on real sessions with people in the field and pulled the full list of queries the assistant actually ran. A short audit prompt makes it show its work: every query it ran, which approved recipe it used, and whether it invented any logic.</li>
+        <li><strong>What we found.</strong> Inside an approved recipe, the assistant was great. Outside one, it didn’t stop or ask. It quietly made up its own logic and handed back a confident answer nobody had checked. A made-up answer looked exactly as polished as a correct one. In one case the answer changed by more than an order of magnitude depending on which definition it guessed.</li>
+        <li><strong>The takeaway.</strong> This wasn’t the AI being dumb, and it wasn’t user error. Nobody had drawn the guardrails for what to do when there is no approved recipe.</li>
+        <li><strong>Two guardrail rules.</strong> Use the approved recipe first and don’t invent logic. Show your work and sanity-check the number.</li>
+        <li><strong>An evaluation loop.</strong> Golden questions with known answers, automated scoring and an AI judge. On top of that, a design for catching bad answers from live usage and turning each confirmed one into a permanent test, with a human checkpoint so we aren’t rubber-stamping.</li>
       </ul>
 
       <figure class="diagram">
@@ -71,8 +86,28 @@
         </div>
       </figure>
 
-      <h2>Outcome shape</h2>
-      <p>Stakeholders can ask questions in plain language and get answers built on the same definitions as the dashboards. Answer quality is measured before each release instead of assumed, so the audience widens only as the scores hold up.</p>
+      <h2><span class="step">04</span>Getting it to the people who use it</h2>
+
+      <p>People use it through the AI assistant they already work in. The work was making that safe to rely on.</p>
+
+      <ul>
+        <li><strong>Say when you’re off-script.</strong> The assistant has to tell the user when it has left the approved path, and label an assumption as an assumption.</li>
+        <li><strong>Fix the biggest trap once.</strong> Matching a customer across systems tripped it up repeatedly. That gets documented once, so it stops being re-guessed every time.</li>
+        <li><strong>Build what people actually ask.</strong> We can’t build a recipe for every question. Tracking how often the assistant goes off-script, plus the feedback users already give, tells us which ones to build next.</li>
+        <li><strong>A readout people can follow.</strong> I wrote the findings up in plain terms: what was done, the problem, two real examples, and recommendations in rough order.</li>
+      </ul>
+
+      <h2><span class="step">05</span>What changed</h2>
+
+      <p>The team had a shared, specific picture of where the assistant could be trusted and where it couldn’t, and a rulebook to close the gap. The guardrail rules and the customer-matching fix were the fast, high-impact items. The automated evaluation loop was designed and out for sign-off, and still had to be built.</p>
+
+      <h2><span class="step">06</span>Honest limitations</h2>
+
+      <ul>
+        <li><strong>“Used the semantic layer” doesn’t mean much.</strong> In two cases the assistant drafted a query from the semantic layer, then ran raw queries directly, so the governed definitions never applied. What matters is the query that actually ran.</li>
+        <li><strong>Some errors aren’t query errors.</strong> One wrong conclusion came from a stale product catalog. The query was clean. No query rule catches that. The reference data has to be kept current.</li>
+        <li><strong>Locking down access isn’t the fix.</strong> The approved recipes need the same access the bad queries used.</li>
+      </ul>
 
       <h2>Reusable pattern</h2>
       <p class="callout">Treat an AI analyst like any other model. Define what right looks like, test against it, and only then widen the audience.</p>

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=5">
+  <link rel="stylesheet" href="../styles.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -29,21 +29,33 @@
       <div class="wrap-narrow">
         <p class="crumb"><a href="/">Home</a> / <a href="/work/">Work</a> / Renewal &amp; health</p>
         <h1>Renewal &amp; health as decision products</h1>
-        <p class="subtitle">Turned post-sales risk into field-ready scores with clear adoption vs commercial lenses.</p>
+        <p class="subtitle">Split two overlapping post-sales scores into separate adoption and commercial lenses the field could read and act on.</p>
         <p class="meta-line">Scoring · Post-sales</p>
       </div>
     </div>
 
     <article class="article wrap-narrow">
-      <h2>Problem</h2>
-      <p>Post-sales teams needed a shared language for risk — but composite “health” scores often blended product usage with commercial structure. That created false certainty: a heavily discounted, under-utilized account could look healthy for the wrong reasons, and a high-usage account on a fragile contract could look fine until renewal.</p>
+      <h2><span class="step">01</span>The business problem</h2>
 
-      <h2>Approach</h2>
+      <p>Post-sales teams had two scores: a health score and a renewal score. On paper they answered different questions. In practice they consumed largely the same usage inputs, so they moved together and sometimes gave competing recommendations for the same account. That created false certainty. A heavily discounted, under-used account could look healthy for the wrong reasons, and a high-usage account on a fragile contract could look fine until renewal.</p>
+
+      <h2><span class="step">02</span>Getting to alignment</h2>
+
+      <p>The first job was to show the overlap, not argue about it. We compared the scores against each other and against historical renewals. The renewal score mostly tracked the usage score, and that made the case for a split better than an opinion could.</p>
+
       <ul>
-        <li>Separated <strong>adoption</strong> (are people using what they bought?) from <strong>commercial</strong> (how is the contract, price, and ARR trajectory behaving?) into MECE lenses.</li>
-        <li>Defined usage once — seats, active users, depth, collaboration — and kept commercial inputs (price, discount, term, true-up) out of the adoption score.</li>
-        <li>Paired model outputs with plain-language talk tracks: what the score means, what it can’t see (budget cuts, exec relationships), and how to use it in renewal conversations.</li>
-        <li>Delivered into the surfaces GTM already lived in — reporting, CRM-adjacent fields, and stakeholder readouts — not a parallel analytics-only world.</li>
+        <li><strong>A bright line.</strong> Seat count and seat trend belong to the commercial lens. Active users divided by seats belongs to the adoption lens. Each input lives in one place.</li>
+        <li><strong>An honest name.</strong> A score with no usage in it measures commercial health, not the probability of renewal. So we renamed it.</li>
+        <li><strong>Sentiment stays separate.</strong> Calls, surveys and support history became their own score, joined to the other two at reporting time and never fed in as an input.</li>
+      </ul>
+
+      <h2><span class="step">03</span>Building it</h2>
+
+      <ul>
+        <li><strong>Points, not a black box.</strong> The commercial score is a transparent points scorecard, not a machine-learning model, so a customer success manager can read why an account scored the way it did.</li>
+        <li><strong>Validated on history.</strong> Weights were derived from past renewal outcomes and tested against them.</li>
+        <li><strong>An override, not an input.</strong> A notice of non-renewal is a precise signal but a rare one. We kept it out of the score and used it as an override that escalates the account directly.</li>
+        <li><strong>A rebuild we chose to do.</strong> The first version looked much stronger than it was, because one input leaked information about the outcome. We stripped it out and rebuilt. The honest version predicts about as well as usage does. Its value is that it tells you something different, and something you can act on.</li>
       </ul>
 
       <figure class="diagram">
@@ -72,8 +84,26 @@
         </div>
       </figure>
 
-      <h2>Outcome shape</h2>
-      <p>Adopted by GTM leadership and CS motions as a standing input to renewal conversations. The durable win wasn’t a single number — it was a shared, explainable frame that sellers and leaders could argue with productively.</p>
+      <h2><span class="step">04</span>Getting it to the people who use it</h2>
+
+      <ul>
+        <li><strong>Where the work happens.</strong> The health and renewal scores surface in the dashboards customer success already uses and drive alerts in the customer success platform. Renewal managers use them to prioritize at-risk revenue earlier in the cycle.</li>
+        <li><strong>The real question was operational.</strong> The analysis worked. What leadership asked was how to make it actionable: is this a dashboard, an email, an alert? Getting there took three things: agreement on the ask, operations support to set up the alerts, and enablement so people acted on them.</li>
+        <li><strong>Talk tracks.</strong> What the score means, what it can’t see (budget cuts, executive relationships), and how to use it in a renewal conversation.</li>
+        <li><strong>Where it stood.</strong> The new commercial score was built as a production data model with tests and a one-page methodology. Putting it next to the adoption lens in the field’s dashboards was the next step when I handed the work over.</li>
+      </ul>
+
+      <h2><span class="step">05</span>What changed</h2>
+
+      <p>The adoption score became one of the most trusted models the team had, and a standing input to renewal conversations for GTM leadership and customer success. The durable win wasn’t a single number. It was a shared, explainable frame that sellers and leaders could argue with productively.</p>
+
+      <h2><span class="step">06</span>Honest limitations</h2>
+
+      <ul>
+        <li><strong>Coverage.</strong> Contract fields are well populated for the sales-led book and sparse outside it, so the commercial lens covers accounts with a sales team attached.</li>
+        <li><strong>The override catches few.</strong> A notice of non-renewal is high precision and low recall. It supplements the score. It doesn’t replace it.</li>
+        <li><strong>Two lenses still need a person.</strong> The scores don’t reconcile themselves. Someone has to hold both up in the operating review and make the call.</li>
+      </ul>
 
       <h2>Reusable pattern</h2>
       <p class="callout">Orthogonal score design + honesty about blind spots. If two signals answer different questions, don’t force them into one composite until a human reconciles them.</p>

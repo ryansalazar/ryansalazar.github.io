@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=5">
+  <link rel="stylesheet" href="../styles.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -35,17 +35,26 @@
     </div>
 
     <article class="article wrap-narrow">
-      <h2>Problem</h2>
-      <p>Analytics here served two audiences: internal teams and customers. I owned all of it, including data modeling, metric definition and insight generation, along with the analytics product customers used. Analytics warehousing ran on Postgres, and the external analytics product needed to be rebuilt and repackaged.</p>
+      <h2><span class="step">01</span>The business problem</h2>
 
-      <h2>Approach</h2>
+      <p>Analytics here served two audiences: internal teams and customers. I owned all of it, including data modeling, metric definition and insight generation, along with the analytics product customers used. Two things needed to change. Analytics warehousing ran on Postgres, and the external analytics product needed to be rebuilt and repackaged.</p>
+
+      <h2><span class="step">02</span>Getting to alignment</h2>
+
+      <p>This was product work as much as analytics work, so the group around the table was wider than an analytics team usually has.</p>
+
+      <ul>
+        <li><strong>Who.</strong> The CTO, the VPs of Engineering, BizOps and RevOps, Finance and GTM leadership.</li>
+        <li><strong>The team.</strong> 25 people across data engineering, software engineering, data science, analytics and quant.</li>
+      </ul>
+
+      <h2><span class="step">03</span>Building it</h2>
+
       <ul>
         <li><strong>Warehouse.</strong> Lifted and shifted analytics warehousing from Postgres to Snowflake.</li>
         <li><strong>External product.</strong> Rebuilt and repackaged the customer-facing analytics product, including redeveloping how it deploys inside the core application.</li>
-        <li><strong>New product.</strong> Built a new product on the company’s data, positioned it within the existing customer base, and sold it to the largest enterprise customers.</li>
+        <li><strong>New product.</strong> Built a new product on the company’s data.</li>
         <li><strong>Predictive work.</strong> The data science and quant teams built predictive insight for customers as well as for internal stakeholders.</li>
-        <li><strong>Team.</strong> Led 25 people across data engineering, software engineering, data science, analytics and quant.</li>
-        <li><strong>Partners.</strong> Worked with the CTO, the VPs of Engineering, BizOps and RevOps, Finance and GTM leadership.</li>
       </ul>
 
       <figure class="diagram">
@@ -80,7 +89,12 @@
         </div>
       </figure>
 
-      <h2>Outcome shape</h2>
+      <h2><span class="step">04</span>Getting it to the people who use it</h2>
+
+      <p>There were two sets of consumers. Customers got the rebuilt analytics product inside the application they already used. The new data product was positioned within the existing customer base and sold to the largest enterprise customers. Internal teams kept getting models, metrics and insight from the same warehouse.</p>
+
+      <h2><span class="step">05</span>What changed</h2>
+
       <p>More efficient syncing, more bespoke products for customers, and a new data product positioned within the customer base and sold to the largest enterprises.</p>
 
       <h2>Reusable pattern</h2>

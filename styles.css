@@ -756,6 +756,13 @@ section {
   }
 }
 
+@media (min-width: 820px) {
+  .principles--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.75rem 4rem;
+  }
+}
+
 .principles li {
   border-top: 1px solid var(--rule-dark);
   padding-top: 1.4rem;
@@ -1245,6 +1252,35 @@ section {
 
 .article > h2:first-child {
   margin-top: 0;
+}
+
+.article h2 .step {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--data);
+  margin-bottom: 0.45rem;
+}
+
+.heard {
+  margin: 1.25rem 0 1.5rem;
+}
+
+.heard dt {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  margin-top: 1.25rem;
+}
+
+.heard dd {
+  margin: 0.45rem 0 0;
+  padding-left: 1rem;
+  border-left: 2px solid var(--data);
+  color: var(--ink-muted);
 }
 
 .article p {

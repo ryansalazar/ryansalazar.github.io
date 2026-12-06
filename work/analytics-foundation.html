@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=5">
+  <link rel="stylesheet" href="../styles.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -35,16 +35,26 @@
     </div>
 
     <article class="article wrap-narrow">
-      <h2>Problem</h2>
-      <p>The company sold through an enterprise sales motion. Marketing, Sales, CX and RevOps each needed numbers they could plan against, and the leadership team needed to be looking at the same ones. The data model and the metrics had to be built from the ground up.</p>
+      <h2><span class="step">01</span>The business problem</h2>
 
-      <h2>Approach</h2>
+      <p>The company sold through an enterprise sales motion. Marketing, Sales, CX and RevOps each needed numbers they could plan against, and the leadership team needed to be looking at the same ones. None of that existed yet. The data model and the metrics had to be built from the ground up, and I started as the only analyst.</p>
+
+      <h2><span class="step">02</span>Getting to alignment</h2>
+
+      <p>A new stack doesn’t settle what a metric means. So the alignment work ran alongside the build, not after it.</p>
+
+      <ul>
+        <li><strong>Who.</strong> The VPs of Marketing, the CSO and CGO, the Marketing, Sales and CX orgs, and RevOps.</li>
+        <li><strong>What we agreed.</strong> The data modeling strategy, and one definition per metric, first across the leadership team and then across the wider org.</li>
+        <li><strong>Why it came first.</strong> A dimensional model is only as useful as the definitions people have signed up to.</li>
+      </ul>
+
+      <h2><span class="step">03</span>Building it</h2>
+
       <ul>
         <li><strong>Stack.</strong> Brought on Redshift, dbt, Fivetran and Looker.</li>
         <li><strong>Model.</strong> Built a Kimball dimensional model so teams could consume data quickly, reliably and correctly.</li>
-        <li><strong>Metrics.</strong> Set the data modeling strategy and aligned metric definitions across the leadership team and the wider org.</li>
-        <li><strong>Partners.</strong> Worked with the VPs of Marketing, the CSO and CGO, the Marketing, Sales and CX orgs, and RevOps.</li>
-        <li><strong>Team.</strong> Started as an individual contributor and grew the function to six analysts and data engineers.</li>
+        <li><strong>Team.</strong> Grew the function from a single IC to six analysts and data engineers.</li>
       </ul>
 
       <figure class="diagram">
@@ -75,7 +85,12 @@
         <p class="flow-note"><b>04</b> Metric definitions agreed with leadership feed the model.</p>
       </figure>
 
-      <h2>Outcome shape</h2>
+      <h2><span class="step">04</span>Getting it to the people who use it</h2>
+
+      <p>The model was built for consumption. Teams got to the data through Looker, on top of the agreed definitions. The aim was simple: a number should mean the same thing in a marketing review as it does in a sales one.</p>
+
+      <h2><span class="step">05</span>What changed</h2>
+
       <p>A stack and a model the org could consume quickly and trust, one set of metric definitions across leadership, and a function that went from a single IC to a team of six.</p>
 
       <h2>Reusable pattern</h2>

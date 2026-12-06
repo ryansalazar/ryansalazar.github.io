@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=5">
+  <link rel="stylesheet" href="../styles.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -29,21 +29,29 @@
       <div class="wrap-narrow">
         <p class="crumb"><a href="/">Home</a> / <a href="/work/">Work</a> / GTM engine</p>
         <h1>GTM analytics engine &amp; field delivery</h1>
-        <p class="subtitle">Built the analytics backbone for pipeline, sales, and post-sales — from warehouse models to seller-facing surfaces.</p>
+        <p class="subtitle">Built the analytics backbone for pipeline, sales and post-sales, from warehouse models to the tools the field already uses.</p>
         <p class="meta-line">Platform · Pipeline to post-sales</p>
       </div>
     </div>
 
     <article class="article wrap-narrow">
-      <h2>Problem</h2>
-      <p>GTM leaders needed one trusted backbone — not a patchwork of one-off dashboards, conflicting metric definitions, and tribal knowledge. Pipeline, sales, and post-sales each had their own reporting gravity. Without consolidation, every planning cycle re-litigated definitions instead of decisions.</p>
+      <h2><span class="step">01</span>The business problem</h2>
 
-      <h2>Approach</h2>
+      <p>GTM leaders needed one trusted backbone. What they had was a patchwork: one-off dashboards, conflicting metric definitions and tribal knowledge. Pipeline, sales and post-sales each had their own reporting, so every planning cycle re-argued definitions instead of making decisions. The goal I set for the team was to move from a reactive reporting function to a partner that helps leadership decide.</p>
+
+      <h2><span class="step">02</span>Getting to alignment</h2>
+
       <ul>
-        <li>Treated GTM analytics as a <strong>product</strong>: metric consolidation, semantic consistency, and clear ownership across pipeline / sales / post-sales domains.</li>
-        <li>Built the stack end-to-end — curated warehouse models, semantic views, reporting surfaces, and reverse-ETL / app delivery into tools the field already used.</li>
-        <li>Ran a planning cadence with GTM leadership so roadmaps tracked business value, not analyst preference.</li>
-        <li>Shipped talk tracks with major systems so LT and operators could explain what changed and why it mattered.</li>
+        <li><strong>Planning as co-design.</strong> We stopped presenting an analytics roadmap to GTM leadership and started building the plan with them, in working sessions, organized around a small number of pillars they cared about.</li>
+        <li><strong>One owner per definition.</strong> Where a metric already had an owner, such as RevOps, we used their definition. Rebuilding our own version in the warehouse is how definitions drift.</li>
+        <li><strong>Changes announced, not discovered.</strong> When a definition had to change, we said what was changing, who it touched and what to re-baseline before the next refresh.</li>
+      </ul>
+
+      <h2><span class="step">03</span>Building it</h2>
+
+      <ul>
+        <li><strong>A product, not a queue.</strong> Treated GTM analytics as a product: consolidated metrics, consistent semantics and clear ownership across pipeline, sales and post-sales.</li>
+        <li><strong>End to end.</strong> Curated warehouse models, a semantic layer, reporting surfaces, and delivery into the tools the field already used.</li>
       </ul>
 
       <figure class="diagram">
@@ -69,8 +77,26 @@
         </div>
       </figure>
 
-      <h2>Outcome shape</h2>
-      <p>Became a trusted source for GTM planning and operational reviews across the motion — the “analytics backbone” stakeholders could point to when definitions or priorities were contested.</p>
+      <h2><span class="step">04</span>Getting it to the people who use it</h2>
+
+      <ul>
+        <li><strong>One front door.</strong> Consolidated scattered dashboards into a single analytics interface, with persistent navigation, grouping by business function and filters that carry from page to page.</li>
+        <li><strong>A monthly read.</strong> A GTM magazine covering the critical metrics for pipeline, sales and post-sales, with reviewed AI commentary and links back to the source data.</li>
+        <li><strong>Into the workflow.</strong> Scores and alerts go into the CRM and the customer success platform, so they show up where the work happens.</li>
+        <li><strong>Talk tracks.</strong> Each major release shipped with a plain-language explanation that leadership and operators could repeat.</li>
+      </ul>
+
+      <h2><span class="step">05</span>What changed</h2>
+
+      <p>It became a trusted source for GTM planning and operating reviews across the motion: the backbone stakeholders pointed to when definitions or priorities were contested.</p>
+
+      <h2><span class="step">06</span>Honest limitations</h2>
+
+      <ul>
+        <li><strong>Shadow reporting doesn’t go away.</strong> People still export data and build their own reports. That is usually a requirements problem, not a data problem. It is also a blind spot: when the upstream data changes, their reporting breaks and nobody on the data side saw it coming.</li>
+        <li><strong>Pipeline impact is the hardest thing to prove.</strong> End-to-end attribution from this work to pipeline was still the biggest open gap.</li>
+        <li><strong>Priorities move.</strong> Leadership priorities shifted between planning rounds. A recurring cadence helps the team re-sequence. It doesn’t remove the whiplash.</li>
+      </ul>
 
       <h2>Reusable pattern</h2>
       <p class="callout">Ship engine → product → talk track as one delivery unit. A perfect model that never reaches the field is unfinished work.</p>
