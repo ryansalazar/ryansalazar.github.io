@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GTM analytics engine &amp; field delivery — Ryan Feather Salazar</title>
+  <meta name="description" content="Building Miro’s GTM analytics backbone from warehouse models to seller-facing surfaces.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="wordmark" href="/">Ryan Feather Salazar</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/work/" aria-current="page">Work</a>
+        <a href="/writing/">Writing</a>
+        <a href="/about.html">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="wrap-narrow">
+        <p class="crumb"><a href="/">Home</a> / <a href="/work/">Work</a> / GTM engine</p>
+        <h1>GTM analytics engine &amp; field delivery</h1>
+        <p class="subtitle">Built the analytics backbone for pipeline, sales, and post-sales — from warehouse models to seller-facing surfaces.</p>
+        <p class="meta-line">Miro · Head of GTM Analytics</p>
+      </div>
+    </div>
+
+    <article class="article wrap-narrow">
+      <h2>Problem</h2>
+      <p>GTM leaders needed one trusted backbone — not a patchwork of one-off dashboards, conflicting metric definitions, and tribal knowledge. Pipeline, sales, and post-sales each had their own reporting gravity. Without consolidation, every planning cycle re-litigated definitions instead of decisions.</p>
+
+      <h2>Approach</h2>
+      <ul>
+        <li>Treated GTM analytics as a <strong>product</strong>: metric consolidation, semantic consistency, and clear ownership across pipeline / sales / post-sales domains.</li>
+        <li>Built the stack end-to-end — curated warehouse models, semantic views, reporting surfaces, and reverse-ETL / app delivery into tools the field already used.</li>
+        <li>Ran a planning cadence with GTM leadership so roadmaps tracked business value, not analyst preference.</li>
+        <li>Shipped talk tracks with major systems so LT and operators could explain what changed and why it mattered.</li>
+      </ul>
+
+      <div class="schematic">Engine → Decision object → Field surface → Talk track
+(warehouse / semantic layer)  (score / alert)   (CRM / dash)   (enablement)</div>
+
+      <h2>Outcome shape</h2>
+      <p>Became a trusted source for GTM planning and operational reviews across the motion — the “analytics backbone” stakeholders could point to when definitions or priorities were contested.</p>
+
+      <h2>Reusable pattern</h2>
+      <p class="callout">Ship engine → product → talk track as one delivery unit. A perfect model that never reaches the field is unfinished work.</p>
+
+      <p>Related writing: <a href="/writing/decision-products.html">Decision products vs dashboards</a>.</p>
+
+      <a class="back-link" href="/work/">← All work</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>© <span id="y"></span> Ryan Feather Salazar</span>
+      <span>GTM analytics · Decision systems</span>
+    </div>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

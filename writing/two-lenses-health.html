@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two lenses for customer health — Ryan Feather Salazar</title>
+  <meta name="description" content="Why blending usage and commercial signals creates confident wrong answers — and how to keep health scores MECE.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="wordmark" href="/">Ryan Feather Salazar</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/work/">Work</a>
+        <a href="/writing/" aria-current="page">Writing</a>
+        <a href="/about.html">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="wrap-narrow">
+        <p class="crumb"><a href="/">Home</a> / <a href="/writing/">Writing</a> / Two lenses</p>
+        <h1>Two lenses for customer health</h1>
+        <p class="subtitle">Why blending usage and commercial signals creates confident wrong answers — and how to keep them MECE.</p>
+      </div>
+    </div>
+
+    <article class="article wrap-narrow">
+      <p>Customer “health” is one of the most requested — and most abused — objects in B2B analytics. The instinct is to build one score that rolls up usage, engagement, support tickets, contract terms, and sentiment. The result looks decisive. It often isn’t.</p>
+
+      <p>Usage and commercial structure answer different questions. When you blend them, you get a number that no one can debug and everyone can argue with selectively.</p>
+
+      <h2>The bright line</h2>
+      <ul>
+        <li><strong>Adoption lens</strong> — Of what they bought, how much is used, and how deeply? Active users, seats in use, collaboration, creation, stickiness. Pure product behavior.</li>
+        <li><strong>Commercial lens</strong> — How is the money and contract behaving? ARR trajectory, price per seat, discount, term, true-up, multi-year structure.</li>
+      </ul>
+
+      <div class="schematic">Adoption lens          Commercial lens
+─────────────          ────────────────
+MAU / seats            ARR trajectory
+Depth / creation       Price / discount
+Collaboration          Term / true-up
+Meetings / stickiness  Plan / structure
+
+        ↘ human reconcile ↙
+           (operating review)</div>
+
+      <h2>Why composites go wrong</h2>
+      <p>A discounted, under-utilized account can look “fine” if commercial weight dominates. A high-usage account on a fragile commercial setup can look fine until renewal. Circular designs — where one health score eats another as an input — make the failure mode worse: you can’t tell which story you’re reading.</p>
+
+      <h2>Design rules</h2>
+      <ul>
+        <li><strong>Define usage once.</strong> Don’t reinvent “active” in three scores with three definitions.</li>
+        <li><strong>Keep domains MECE.</strong> Adoption inputs stay out of commercial; commercial inputs stay out of adoption.</li>
+        <li><strong>Present side by side.</strong> Let a human reconcile. Don’t pretend a weighted average is judgment.</li>
+        <li><strong>Name the blind spots.</strong> Budget cuts, reorgs, executive relationships — say what the score can’t see.</li>
+        <li><strong>Ship the talk track.</strong> Score bands without language become ambient anxiety in Salesforce.</li>
+      </ul>
+
+      <h2>When a single predictive score is fine</h2>
+      <p>Renewal propensity models can be useful. Treat them as a <em>different product</em> with a clear job (“rank renewal risk”), not as a replacement for MECE diagnostic lenses. Prediction and diagnosis are different decisions.</p>
+
+      <p class="callout">If two signals answer different questions, don’t force them into one composite until a human reconciles them.</p>
+
+      <a class="back-link" href="/writing/">← All writing</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>© <span id="y"></span> Ryan Feather Salazar</span>
+      <span>GTM analytics · Decision systems</span>
+    </div>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

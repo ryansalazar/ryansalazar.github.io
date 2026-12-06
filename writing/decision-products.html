@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Decision products vs dashboards — Ryan Feather Salazar</title>
+  <meta name="description" content="Most GTM analytics orgs drown in Looker. The ones that win ship a small set of decision objects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="wordmark" href="/">Ryan Feather Salazar</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/work/">Work</a>
+        <a href="/writing/" aria-current="page">Writing</a>
+        <a href="/about.html">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="wrap-narrow">
+        <p class="crumb"><a href="/">Home</a> / <a href="/writing/">Writing</a> / Decision products</p>
+        <h1>Decision products vs dashboards</h1>
+        <p class="subtitle">Most GTM analytics orgs drown in Looker. The ones that win ship a small set of decision objects.</p>
+      </div>
+    </div>
+
+    <article class="article wrap-narrow">
+      <p>Dashboards are easy to request and hard to retire. Every GTM function wants “visibility.” Visibility without a decision is theater. The analytics teams that create leverage don’t win by owning more explores — they win by shipping a short list of <strong>decision products</strong>: scores, queues, alerts, and field surfaces that change what someone does on Monday.</p>
+
+      <h2>What a decision product is</h2>
+      <p>A decision product has four parts:</p>
+      <ol>
+        <li><strong>A named decision</strong> — renew / expand / prioritize / reassign / investigate.</li>
+        <li><strong>An object</strong> — a score, a ranked list, a flag, a recommended motion — not a chart gallery.</li>
+        <li><strong>A surface</strong> — where the decision-maker already works (CRM, workflow tool, operating review), not only BI.</li>
+        <li><strong>A talk track</strong> — how a non-analyst explains the object, its limits, and the next step.</li>
+      </ol>
+
+      <div class="schematic">Decision → Object → Surface → Talk track
+  ↑           ↑         ↑           ↑
+named      score /    CRM /     enablement
+choice     queue /    review     + limits
+           alert</div>
+
+      <h2>Why dashboards still matter</h2>
+      <p>Dashboards are excellent for exploration, QA, and narrative support. They are a poor default for operational decisions. If your roadmap is a queue of “add a tile,” you are optimizing for requester comfort, not field behavior.</p>
+
+      <h2>Operating rules</h2>
+      <ul>
+        <li><strong>Start from the decision, not the data.</strong> “What will someone do differently?” beats “What can we show?”</li>
+        <li><strong>Cap the portfolio.</strong> A small set of decision products, maintained well, beats a long tail of barely used reports.</li>
+        <li><strong>Ship enablement with the release.</strong> If LT can’t explain it, it isn’t done.</li>
+        <li><strong>Measure adoption of the object</strong> — use in CRM, presence in operating reviews — not just dashboard views.</li>
+      </ul>
+
+      <h2>When this fails</h2>
+      <p>Decision products fail when they are opaque, politically contested, or disconnected from workflow. A brilliant score that lives only in a Looker folder is still a dashboard in disguise. Fix the surface and the talk track before you add another input feature.</p>
+
+      <p class="callout">Reporting is a means. The product is the decision object.</p>
+
+      <a class="back-link" href="/writing/">← All writing</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>© <span id="y"></span> Ryan Feather Salazar</span>
+      <span>GTM analytics · Decision systems</span>
+    </div>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
