@@ -16,7 +16,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -34,50 +34,80 @@
 
   <main>
     <section class="hero">
-      <div class="wrap">
-        <h1>Ryan Feather Salazar</h1>
-        <p class="lede">I build GTM decision systems — scores, engines, and field tools that help revenue teams act — and I lead the analytics orgs that ship them.</p>
-        <p class="meta">Head of GTM Analytics, Miro · Open to leadership roles and selective advisory</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="#contact">Get in touch</a>
-          <a class="btn btn-ghost" href="#work">Selected work</a>
+      <div class="wrap hero-grid">
+        <div>
+          <h1 class="hero-name">Ryan Feather Salazar</h1>
+          <p class="display">I build GTM <em>decision systems</em>, and lead the analytics orgs that ship them.</p>
+          <p class="lede">Scores, engines and field tools that help revenue teams act, built across Miro, VTS and Culture Amp.</p>
+          <p class="status"><span class="dot"></span>Open to leadership roles and selective advisory</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="#work">Selected work</a>
+          </div>
         </div>
-        <dl class="scope">
-          <div>
-            <dt>Experience</dt>
-            <dd>Miro · VTS · Culture Amp</dd>
-          </div>
-          <div>
-            <dt>Teams</dt>
-            <dd>Grew one function from a single IC to six. Led a 25-person data org across data engineering, software engineering, data science, analytics and quant.</dd>
-          </div>
-          <div>
-            <dt>Partners</dt>
-            <dd>CTO, CSO and CGO; VPs of Marketing, Engineering, BizOps and RevOps; Finance and GTM leadership.</dd>
-          </div>
-          <div>
-            <dt>Focus</dt>
-            <dd>Decision products, data modeling and metric design, delivery into the tools stakeholders already use, customer-facing data products.</dd>
-          </div>
-        </dl>
+        <aside class="scope-card" aria-label="At a glance">
+          <p class="card-label">At a glance</p>
+          <dl class="scope">
+            <div>
+              <dt>Role</dt>
+              <dd>Head of GTM Analytics, Miro</dd>
+            </div>
+            <div>
+              <dt>Before</dt>
+              <dd>VTS · Culture Amp</dd>
+            </div>
+            <div>
+              <dt>Partners</dt>
+              <dd>CTO, CSO and CGO; VPs of Marketing, Engineering, BizOps and RevOps; Finance and GTM leadership.</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Decision products, data modeling and metric design, delivery into the tools stakeholders already use, customer-facing data products.</dd>
+            </div>
+          </dl>
+        </aside>
       </div>
     </section>
 
-    <section id="how">
+    <section class="stats-band band-sand" aria-label="By the numbers">
+      <div class="wrap stats">
+        <div>
+          <strong>12</strong>
+          <span>years in data</span>
+        </div>
+        <div>
+          <strong>3</strong>
+          <span>analytics teams built or led, at Miro, VTS and Culture Amp</span>
+        </div>
+        <div>
+          <strong>25</strong>
+          <span>people in the largest org, across engineering, data science, analytics and quant</span>
+        </div>
+        <div>
+          <strong>1<i>→</i>6</strong>
+          <span>a function grown from a single IC</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="band-dark">
       <div class="wrap">
         <p class="section-label">How I work</p>
         <h2>Three operating principles</h2>
         <ol class="principles">
           <li>
-            <strong>Decision products over dashboards</strong>
+            <span class="num">01</span>
+            <h3>Decision products over dashboards</h3>
             <p>If it doesn’t change a seller’s or leader’s next action, it’s unfinished. Reporting is a means; the product is the decision object — a score, an engine, a field surface.</p>
           </li>
           <li>
-            <strong>Separate the lenses</strong>
+            <span class="num">02</span>
+            <h3>Separate the lenses</h3>
             <p>Adoption and commercial health are different problems. Mixing them creates confident wrong answers. Keep lenses MECE, then reconcile in judgment — not in a single opaque composite.</p>
           </li>
           <li>
-            <strong>Talk tracks ship with the system</strong>
+            <span class="num">03</span>
+            <h3>Talk tracks ship with the system</h3>
             <p>Models don’t land unless stakeholders can explain the “why” in their own words. Enablement is part of delivery, not a follow-up.</p>
           </li>
         </ol>
@@ -91,7 +121,10 @@
         <p class="section-intro">Six pieces of work from my last three roles, roughly in the order they happened. Confidential metrics and customer data are left out. The problem and the approach are what carry over.</p>
         <div class="work-grid">
           <article class="work-card">
-            <p class="tag">Foundations · Enterprise sales motion</p>
+            <div class="card-head">
+              <p class="tag">Foundations · Enterprise sales motion</p>
+              <span class="num">01</span>
+            </div>
             <h3><a href="/work/analytics-foundation.html">An analytics function built from zero</a></h3>
             <p>Built the stack, the data model and the metrics for an enterprise sales motion, and grew the team from one IC to six.</p>
             <dl class="facts">
@@ -102,7 +135,10 @@
             <a class="more" href="/work/analytics-foundation.html">Read case study →</a>
           </article>
           <article class="work-card">
-            <p class="tag">Data products · Customer-facing</p>
+            <div class="card-head">
+              <p class="tag">Data products · Customer-facing</p>
+              <span class="num">02</span>
+            </div>
             <h3><a href="/work/data-products.html">Analytics as a customer-facing product</a></h3>
             <p>Ran a 25-person data org that built analytics for customers as well as for the company.</p>
             <dl class="facts">
@@ -113,7 +149,10 @@
             <a class="more" href="/work/data-products.html">Read case study →</a>
           </article>
           <article class="work-card">
-            <p class="tag">Platform · Pipeline to post-sales</p>
+            <div class="card-head">
+              <p class="tag">Platform · Pipeline to post-sales</p>
+              <span class="num">03</span>
+            </div>
             <h3><a href="/work/gtm-engine.html">GTM analytics engine &amp; field delivery</a></h3>
             <p>Built the analytics backbone for pipeline, sales and post-sales, from warehouse models to seller-facing surfaces.</p>
             <dl class="facts">
@@ -124,7 +163,10 @@
             <a class="more" href="/work/gtm-engine.html">Read case study →</a>
           </article>
           <article class="work-card">
-            <p class="tag">Scoring · Post-sales</p>
+            <div class="card-head">
+              <p class="tag">Scoring · Post-sales</p>
+              <span class="num">04</span>
+            </div>
             <h3><a href="/work/renewal-health.html">Renewal &amp; health as decision products</a></h3>
             <p>Turned post-sales risk into field-ready scores with separate adoption and commercial lenses.</p>
             <dl class="facts">
@@ -135,7 +177,10 @@
             <a class="more" href="/work/renewal-health.html">Read case study →</a>
           </article>
           <article class="work-card">
-            <p class="tag">Intelligence · Enterprise accounts</p>
+            <div class="card-head">
+              <p class="tag">Intelligence · Enterprise accounts</p>
+              <span class="num">05</span>
+            </div>
             <h3><a href="/work/account-intelligence.html">Account intelligence &amp; intent</a></h3>
             <p>Connected product and unstructured GTM signal into account-level focus and next-best motion.</p>
             <dl class="facts">
@@ -146,7 +191,10 @@
             <a class="more" href="/work/account-intelligence.html">Read case study →</a>
           </article>
           <article class="work-card">
-            <p class="tag">Attribution · Marketing to sales</p>
+            <div class="card-head">
+              <p class="tag">Attribution · Marketing to sales</p>
+              <span class="num">06</span>
+            </div>
             <h3><a href="/work/pipeline-handoff.html">Pipeline trust &amp; marketing ↔ sales handoff</a></h3>
             <p>Diagnosed where inbound quality died between marketing and sales, and reframed attribution toward commercial value.</p>
             <dl class="facts">
@@ -160,7 +208,7 @@
       </div>
     </section>
 
-    <section id="experience">
+    <section id="experience" class="band-sand">
       <div class="wrap">
         <p class="section-label">Experience</p>
         <h2>Three companies, one direction</h2>
@@ -191,7 +239,7 @@
             </div>
           </li>
         </ol>
-        <p style="margin-top:1.5rem"><a href="/about.html">More about me →</a></p>
+        <a class="more-link" href="/about.html">More about me →</a>
       </div>
     </section>
 
@@ -199,25 +247,25 @@
       <div class="wrap">
         <p class="section-label">Writing</p>
         <h2>Methods</h2>
-        <p class="section-intro">Pattern pieces on how GTM analytics systems should be designed — useful whether you’re hiring for the function or bringing in outside help.</p>
-        <ul class="writing-list">
-          <li>
-            <a href="/writing/decision-products.html">
-              <h3>Decision products vs dashboards</h3>
-              <p>Most GTM analytics orgs drown in Looker. The ones that win ship a small set of decision objects.</p>
-            </a>
-          </li>
-          <li>
-            <a href="/writing/two-lenses-health.html">
-              <h3>Two lenses for customer health</h3>
-              <p>Why blending usage and commercial signals creates confident wrong answers — and how to keep them MECE.</p>
-            </a>
-          </li>
-        </ul>
+        <p class="section-intro">Pattern pieces on how GTM analytics systems should be designed, useful whether you’re hiring for the function or bringing in outside help.</p>
+        <div class="essay-grid">
+          <a class="essay-card" href="/writing/decision-products.html">
+            <p class="tag">Method essay</p>
+            <h3>Decision products vs dashboards</h3>
+            <p>Most GTM analytics orgs drown in Looker. The ones that win ship a small set of decision objects.</p>
+            <span class="more">Read essay →</span>
+          </a>
+          <a class="essay-card" href="/writing/two-lenses-health.html">
+            <p class="tag">Method essay</p>
+            <h3>Two lenses for customer health</h3>
+            <p>Why blending usage and commercial signals creates confident wrong answers — and how to keep them MECE.</p>
+            <span class="more">Read essay →</span>
+          </a>
+        </div>
       </div>
     </section>
 
-    <section id="roles">
+    <section id="roles" class="band-dark">
       <div class="wrap">
         <p class="section-label">Working together</p>
         <h2>Leadership roles &amp; selective advisory</h2>
@@ -225,25 +273,21 @@
           <div class="cta-panel">
             <h3>For companies hiring</h3>
             <p>Open to Head of GTM Analytics / Business Data &amp; Analytics leadership roles — especially where the mandate is to build decision systems, not just reporting.</p>
-            <a class="btn btn-primary" href="https://www.linkedin.com/in/ryanfsalazar/">Connect about a role</a>
+            <a class="btn btn-primary" href="mailto:ryansala@gmail.com?subject=Leadership%20role">Email about a role</a>
           </div>
           <div class="cta-panel">
             <h3>For teams who need a sharp outside brain</h3>
             <p>Selective advisory on GTM decision systems, scoring design, and analytics operating models.</p>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/ryanfsalazar/">Connect about advisory</a>
+            <a class="btn btn-ghost" href="mailto:ryansala@gmail.com?subject=Advisory">Email about advisory</a>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="wrap">
-        <p class="section-label">Contact</p>
-        <h2>Say hello</h2>
-        <ul class="contact-list">
-          <li><a href="https://www.linkedin.com/in/ryanfsalazar/" rel="noopener noreferrer">LinkedIn</a></li>
-          <li><a href="https://github.com/ryansalazar" rel="noopener noreferrer">GitHub</a></li>
-        </ul>
+        <div class="contact-row" id="contact">
+          <a class="big-mail" href="mailto:ryansala@gmail.com">ryansala@gmail.com</a>
+          <ul class="contact-list">
+            <li><a href="https://www.linkedin.com/in/ryanfsalazar/" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/ryansalazar" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
       </div>
     </section>
   </main>
