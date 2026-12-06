@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natural-language analytics people can trust — Ryan Feather Salazar</title>
+  <meta name="description" content="Putting an AI assistant on a semantic layer with agreed metrics, and measuring its answer quality before widening the audience.">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=5">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="wordmark" href="/">Ryan Feather Salazar</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/work/" aria-current="page">Work</a>
+        <a href="/writing/">Writing</a>
+        <a href="/about.html">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="wrap-narrow">
+        <p class="crumb"><a href="/">Home</a> / <a href="/work/">Work</a> / Natural-language analytics</p>
+        <h1>Natural-language analytics people can trust</h1>
+        <p class="subtitle">Put an AI assistant on a semantic layer with agreed metrics, and measured its answer quality before widening the audience.</p>
+        <p class="meta-line">AI · Self-serve analytics</p>
+      </div>
+    </div>
+
+    <article class="article wrap-narrow">
+      <h2>Problem</h2>
+      <p>Business questions queued behind analysts. An AI assistant pointed straight at the warehouse will answer anything, but it guesses at joins and at what a metric means. A confident wrong number costs more trust than a slow right one, so the question was never whether the assistant could write a query. It was whether anyone could rely on the answer.</p>
+
+      <h2>Approach</h2>
+      <ul>
+        <li><strong>Semantic layer.</strong> Defined entities, relationships, dimensions and metrics once, on top of the governed data models, so the assistant queries agreed definitions instead of raw tables.</li>
+        <li><strong>Business rules.</strong> Wrote down the rules a model can’t infer, such as which filters apply by default and which metric a term refers to, and kept them in the semantic layer itself.</li>
+        <li><strong>Verified queries.</strong> Paired each semantic model with verified question-and-query examples for the questions people ask most.</li>
+        <li><strong>Evaluation.</strong> Built golden datasets of questions with known answers and scored the assistant against them, with automated checks and an AI judge for the cases rules can’t check, both before release and on live usage.</li>
+        <li><strong>Team tooling.</strong> Applied the same pattern to the analytics team’s own AI agents: documented context and written procedures for recurring analyses.</li>
+      </ul>
+
+      <figure class="diagram">
+        <figcaption><b>Fig. 1</b>Answers go through the definitions, and get checked</figcaption>
+        <div class="flow flow--h">
+          <div class="flow-node">
+            <span class="flow-k">01 Question</span>
+            <span class="flow-t">Plain language</span>
+          </div>
+          <div class="flow-node is-key">
+            <span class="flow-k">02 Semantic layer</span>
+            <span class="flow-t">Agreed metrics</span>
+            <span class="flow-d">Verified queries</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">03 Answer</span>
+            <span class="flow-t">Query and result</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">04 Evaluation</span>
+            <span class="flow-t">Golden questions</span>
+            <span class="flow-d">Scorers and a judge</span>
+          </div>
+        </div>
+      </figure>
+
+      <h2>Outcome shape</h2>
+      <p>Stakeholders can ask questions in plain language and get answers built on the same definitions as the dashboards. Answer quality is measured before each release instead of assumed, so the audience widens only as the scores hold up.</p>
+
+      <h2>Reusable pattern</h2>
+      <p class="callout">Treat an AI analyst like any other model. Define what right looks like, test against it, and only then widen the audience.</p>
+
+      <p>Related writing: <a href="/writing/ai-in-decision-systems.html">Where AI belongs in a decision system</a>.</p>
+
+      <a class="back-link" href="/work/">← All work</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>© <span id="y"></span> Ryan Feather Salazar</span>
+      <span>Analytics · AI · Business impact</span>
+    </div>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

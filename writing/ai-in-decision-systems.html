@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where AI belongs in a decision system — Ryan Feather Salazar</title>
+  <meta name="description" content="AI is good at three jobs in an analytics stack. Deciding what a metric means isn’t one of them.">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=5">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="wordmark" href="/">Ryan Feather Salazar</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/work/">Work</a>
+        <a href="/writing/" aria-current="page">Writing</a>
+        <a href="/about.html">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="wrap-narrow">
+        <p class="crumb"><a href="/">Home</a> / <a href="/writing/">Writing</a> / AI in decision systems</p>
+        <h1>Where AI belongs in a decision system</h1>
+        <p class="subtitle">AI is good at three jobs in an analytics stack. Deciding what a metric means isn’t one of them.</p>
+      </div>
+    </div>
+
+    <article class="article wrap-narrow">
+      <p>Most “AI for analytics” pitches start with a chat box on top of the warehouse. That puts the model in charge of the part it is worst at: knowing what the business means by its own numbers. I treat AI as a component inside a <a href="/writing/decision-products.html">decision system</a>, with specific jobs, and I keep the rest with people.</p>
+
+      <h2>Three jobs AI does well</h2>
+      <ol>
+        <li><strong>Synthesis.</strong> Turning unstructured material, such as calls, notes and deal context, into something structured enough to sit beside the numbers.</li>
+        <li><strong>Translation.</strong> Turning a plain-language question into a query against definitions that already exist.</li>
+        <li><strong>Recommendation.</strong> Proposing a next step, with its reasons, at a level a person can evaluate.</li>
+      </ol>
+
+      <figure class="diagram">
+        <figcaption><b>Fig. 1</b>Where each job sits in the system</figcaption>
+        <div class="flow flow--h">
+          <div class="flow-node">
+            <span class="flow-k">01 Sources</span>
+            <span class="flow-t">AI synthesizes</span>
+            <span class="flow-d">Calls, notes, deal context</span>
+          </div>
+          <div class="flow-node is-key">
+            <span class="flow-k">02 Model</span>
+            <span class="flow-t">People define</span>
+            <span class="flow-d">Metrics, semantic layer</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">03 Decision object</span>
+            <span class="flow-t">AI recommends</span>
+            <span class="flow-d">Next step, with reasons</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">04 Surface</span>
+            <span class="flow-t">AI translates</span>
+            <span class="flow-d">Questions into queries</span>
+          </div>
+        </div>
+      </figure>
+
+      <h2>What stays with people</h2>
+      <ul>
+        <li><strong>The definitions.</strong> What counts as an active user, a qualified opportunity or a healthy account is an agreement between leaders. A model can apply it but shouldn’t invent it.</li>
+        <li><strong>The decision.</strong> The system produces a score, a brief or a suggestion. A person renews, reassigns or escalates.</li>
+        <li><strong>The limits.</strong> Someone has to say what the system can’t see, such as a budget cut or an executive relationship, and put that in the talk track.</li>
+      </ul>
+
+      <h2>Operating rules</h2>
+      <ul>
+        <li><strong>Ground it in the semantic layer.</strong> The assistant should query agreed metrics, not raw tables.</li>
+        <li><strong>Evaluate before you widen the audience.</strong> Keep a set of questions with known answers, score against it automatically, and use a judge for the cases rules can’t check.</li>
+        <li><strong>Prefer a transparent engine when the training data isn’t there.</strong> Thresholds people can read and tune beat a model nobody can question.</li>
+        <li><strong>Show the reasons.</strong> A recommendation without a “why” can’t be argued with, so it gets ignored.</li>
+      </ul>
+
+      <h2>The same rules apply to the team’s own tools</h2>
+      <p>Analytics teams now use AI agents for their own work: finding the right data model, drafting a query, running a recurring analysis. The discipline is the same. Give the agent documented context, write recurring analyses down as procedures it can follow, and review what it produces. An agent that knows the team’s conventions is real leverage. One that doesn’t is a faster way to produce plausible wrong answers.</p>
+
+      <p class="callout">Let AI read, translate and suggest. Keep the definitions and the decision with people.</p>
+
+      <p>Related work: <a href="/work/account-intelligence.html">Account intelligence &amp; intent</a> and <a href="/work/natural-language-analytics.html">Natural-language analytics people can trust</a>.</p>
+
+      <a class="back-link" href="/writing/">← All writing</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>© <span id="y"></span> Ryan Feather Salazar</span>
+      <span>Analytics · AI · Business impact</span>
+    </div>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

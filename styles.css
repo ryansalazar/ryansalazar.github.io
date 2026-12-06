@@ -315,6 +315,11 @@ section {
   margin: 0 0 1.4rem;
 }
 
+.hero-name span {
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
 .display {
   font-family: var(--display);
   font-weight: 500;
@@ -327,6 +332,10 @@ section {
 .display em {
   font-style: italic;
   color: var(--accent);
+}
+
+.nowrap {
+  white-space: nowrap;
 }
 
 .lede {
@@ -1014,6 +1023,17 @@ section {
   .essay-grid {
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
+  }
+}
+
+@media (min-width: 980px) {
+  .essay-grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+
+  .essay-grid--3 .essay-card h3 {
+    font-size: 1.55rem;
   }
 }
 

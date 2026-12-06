@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Account intelligence &amp; intent — Ryan Feather Salazar</title>
-  <meta name="description" content="Connecting product and unstructured GTM signal into account-level focus for enterprise sellers.">
+  <meta name="description" content="Using AI to turn calls, deal context and product signal into account-level focus for enterprise sellers.">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=4">
+  <link rel="stylesheet" href="../styles.css?v=5">
 </head>
 <body>
   <header class="site-header">
@@ -29,8 +29,8 @@
       <div class="wrap-narrow">
         <p class="crumb"><a href="/">Home</a> / <a href="/work/">Work</a> / Account intelligence</p>
         <h1>Account intelligence &amp; intent</h1>
-        <p class="subtitle">Connected product and unstructured GTM signal into account-level focus and next-best motion.</p>
-        <p class="meta-line">Intelligence · Enterprise accounts</p>
+        <p class="subtitle">Used AI to turn calls, deal context and product signal into account-level focus and a recommended next motion.</p>
+        <p class="meta-line">AI · Enterprise accounts</p>
       </div>
     </div>
 
@@ -40,10 +40,10 @@
 
       <h2>Approach</h2>
       <ul>
-        <li>Built account-level intelligence that synthesized structured GTM data with distilled unstructured signal (calls, deal context) into something a human could skim.</li>
-        <li>For new product intent (where conversion history didn’t yet exist for clean ML), shipped transparent threshold / outlier engines first — explainable, tunable, and honest about what they weren’t.</li>
-        <li>Framed recommendations at the level of strategic motion and phase (jobs-to-be-done), not brittle micro-tasks — so guidance stayed useful as accounts moved.</li>
-        <li>Kept GTM noise (sales activity alone) from contaminating pure product-intent signals when purity mattered for trust.</li>
+        <li><strong>Synthesis.</strong> Used language models to distill call transcripts and deal context into a short account brief, joined to structured GTM data and product telemetry, so a seller could skim it.</li>
+        <li><strong>Intent.</strong> For new product intent, where conversion history didn’t yet exist for clean ML, shipped transparent threshold and outlier engines first: explainable, tunable, and honest about what they weren’t.</li>
+        <li><strong>Recommendations.</strong> Generated next-best-action recommendations grounded in a library of seller jobs-to-be-done and the account’s own data. Each one names a strategic motion and phase and gives its reason, not a brittle micro-task, so guidance stays useful as accounts move.</li>
+        <li><strong>Signal purity.</strong> Kept GTM noise (sales activity alone) from contaminating pure product-intent signals when purity mattered for trust.</li>
       </ul>
 
       <figure class="diagram">
@@ -66,7 +66,7 @@
           <div class="flow-node is-key">
             <span class="flow-k">Synthesis</span>
             <span class="flow-t">Account intelligence</span>
-            <span class="flow-d">Plus threshold-based intent</span>
+            <span class="flow-d">AI synthesis plus threshold-based intent</span>
           </div>
           <div class="flow-node">
             <span class="flow-k">Output</span>
@@ -77,10 +77,12 @@
       </figure>
 
       <h2>Outcome shape</h2>
-      <p>Moved teams from static account lists toward prioritized, explainable focus areas — intelligence that supported judgment instead of pretending to replace it.</p>
+      <p>Moved teams from static account lists toward prioritized, explainable focus areas. The AI supports a seller’s judgment and shows its reasons; it doesn’t pretend to replace it.</p>
 
       <h2>Reusable pattern</h2>
       <p class="callout">When training data isn’t ready, ship a transparent deterministic engine. Narrative synthesis plus clear thresholds beats a black box no one trusts.</p>
+
+      <p>Related writing: <a href="/writing/ai-in-decision-systems.html">Where AI belongs in a decision system</a>.</p>
 
       <a class="back-link" href="/work/">← All work</a>
     </article>
@@ -89,7 +91,7 @@
   <footer class="site-footer">
     <div class="inner">
       <span>© <span id="y"></span> Ryan Feather Salazar</span>
-      <span>GTM analytics · Decision systems</span>
+      <span>Analytics · AI · Business impact</span>
     </div>
   </footer>
   <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
