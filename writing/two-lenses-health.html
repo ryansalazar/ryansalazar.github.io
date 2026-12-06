@@ -8,7 +8,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -44,15 +44,26 @@
         <li><strong>Commercial lens</strong> — How is the money and contract behaving? ARR trajectory, price per seat, discount, term, true-up, multi-year structure.</li>
       </ul>
 
-      <div class="schematic">Adoption lens          Commercial lens
-─────────────          ────────────────
-MAU / seats            ARR trajectory
-Depth / creation       Price / discount
-Collaboration          Term / true-up
-Meetings / stickiness  Plan / structure
-
-        ↘ human reconcile ↙
-           (operating review)</div>
+      <figure class="diagram">
+        <figcaption><b>Fig. 1</b>Two lenses, reconciled by a person</figcaption>
+        <div class="flow">
+          <div class="lens-pair">
+            <div class="flow-node">
+              <span class="flow-k">Adoption lens</span>
+              <ul class="flow-list"><li>MAU / seats</li><li>Depth / creation</li><li>Collaboration</li><li>Meetings / stickiness</li></ul>
+            </div>
+            <div class="flow-node">
+              <span class="flow-k">Commercial lens</span>
+              <ul class="flow-list"><li>ARR trajectory</li><li>Price / discount</li><li>Term / true-up</li><li>Plan / structure</li></ul>
+            </div>
+          </div>
+          <div class="flow-node is-key">
+            <span class="flow-k">Reconcile</span>
+            <span class="flow-t">Human judgment</span>
+            <span class="flow-d">In the operating review</span>
+          </div>
+        </div>
+      </figure>
 
       <h2>Why composites go wrong</h2>
       <p>A discounted, under-utilized account can look “fine” if commercial weight dominates. A high-usage account on a fragile commercial setup can look fine until renewal. Circular designs — where one health score eats another as an input — make the failure mode worse: you can’t tell which story you’re reading.</p>

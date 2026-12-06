@@ -16,7 +16,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -45,48 +45,71 @@
             <a class="btn btn-ghost" href="#work">Selected work</a>
           </div>
         </div>
-        <aside class="scope-card" aria-label="At a glance">
-          <p class="card-label">At a glance</p>
-          <dl class="scope">
-            <div>
-              <dt>Role</dt>
-              <dd>Head of GTM Analytics, Miro</dd>
+        <figure class="diagram hero-diagram">
+          <figcaption><b>Fig. 1</b>How a decision system is put together</figcaption>
+          <div class="with-rail">
+            <div class="flow">
+              <div class="flow-node">
+                <span class="flow-k">01 Sources</span>
+                <span class="chips"><span class="chip">CRM</span><span class="chip">Product usage</span><span class="chip">Calls</span></span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-k">02 Model</span>
+                <span class="chips"><span class="chip">Warehouse</span><span class="chip">Metric definitions</span></span>
+              </div>
+              <div class="flow-node is-key">
+                <span class="flow-k">03 Decision object</span>
+                <span class="chips"><span class="chip">Score</span><span class="chip">Queue</span><span class="chip">Alert</span></span>
+              </div>
+              <div class="flow-node">
+                <span class="flow-k">04 Field surface</span>
+                <span class="chips"><span class="chip">CRM</span><span class="chip">Operating review</span></span>
+              </div>
             </div>
-            <div>
-              <dt>Before</dt>
-              <dd>VTS · Culture Amp</dd>
-            </div>
-            <div>
-              <dt>Partners</dt>
-              <dd>CTO, CSO and CGO; VPs of Marketing, Engineering, BizOps and RevOps; Finance and GTM leadership.</dd>
-            </div>
-            <div>
-              <dt>Focus</dt>
-              <dd>Decision products, data modeling and metric design, delivery into the tools stakeholders already use, customer-facing data products.</dd>
-            </div>
-          </dl>
-        </aside>
+            <div class="rail"><span>Talk track ships with the system</span></div>
+          </div>
+        </figure>
       </div>
     </section>
 
-    <section class="stats-band band-sand" aria-label="By the numbers">
-      <div class="wrap stats">
-        <div>
-          <strong>12</strong>
-          <span>years in data</span>
+    <section class="spec-band band-sand" aria-label="At a glance">
+      <div class="wrap">
+        <div class="cols4 stats">
+          <div>
+            <strong>12</strong>
+            <span>years in data</span>
+          </div>
+          <div>
+            <strong>3</strong>
+            <span>analytics teams built or led, at Miro, VTS and Culture Amp</span>
+          </div>
+          <div>
+            <strong>25</strong>
+            <span>people in the largest org, across engineering, data science, analytics and quant</span>
+          </div>
+          <div>
+            <strong>1<i>→</i>6</strong>
+            <span>a function grown from a single IC</span>
+          </div>
         </div>
-        <div>
-          <strong>3</strong>
-          <span>analytics teams built or led, at Miro, VTS and Culture Amp</span>
-        </div>
-        <div>
-          <strong>25</strong>
-          <span>people in the largest org, across engineering, data science, analytics and quant</span>
-        </div>
-        <div>
-          <strong>1<i>→</i>6</strong>
-          <span>a function grown from a single IC</span>
-        </div>
+        <dl class="cols4 spec">
+          <div>
+            <dt>Role</dt>
+            <dd>Head of GTM Analytics, Miro</dd>
+          </div>
+          <div>
+            <dt>Before</dt>
+            <dd>VTS · Culture Amp</dd>
+          </div>
+          <div>
+            <dt>Partners</dt>
+            <dd>CTO, CSO and CGO; VPs of Marketing, Engineering, BizOps and RevOps; Finance and GTM leadership.</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Decision products, data modeling and metric design, delivery into the tools stakeholders already use, customer-facing data products.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
@@ -96,17 +119,17 @@
         <h2>Three operating principles</h2>
         <ol class="principles">
           <li>
-            <span class="num">01</span>
+            <span class="num">01 / 03</span>
             <h3>Decision products over dashboards</h3>
             <p>If it doesn’t change a seller’s or leader’s next action, it’s unfinished. Reporting is a means; the product is the decision object — a score, an engine, a field surface.</p>
           </li>
           <li>
-            <span class="num">02</span>
+            <span class="num">02 / 03</span>
             <h3>Separate the lenses</h3>
             <p>Adoption and commercial health are different problems. Mixing them creates confident wrong answers. Keep lenses MECE, then reconcile in judgment — not in a single opaque composite.</p>
           </li>
           <li>
-            <span class="num">03</span>
+            <span class="num">03 / 03</span>
             <h3>Talk tracks ship with the system</h3>
             <p>Models don’t land unless stakeholders can explain the “why” in their own words. Enablement is part of delivery, not a follow-up.</p>
           </li>
@@ -119,92 +142,88 @@
         <p class="section-label">Selected work</p>
         <h2>From reporting to decision systems</h2>
         <p class="section-intro">Six pieces of work from my last three roles, roughly in the order they happened. Confidential metrics and customer data are left out. The problem and the approach are what carry over.</p>
-        <div class="work-grid">
-          <article class="work-card">
-            <div class="card-head">
-              <p class="tag">Foundations · Enterprise sales motion</p>
-              <span class="num">01</span>
-            </div>
-            <h3><a href="/work/analytics-foundation.html">An analytics function built from zero</a></h3>
-            <p>Built the stack, the data model and the metrics for an enterprise sales motion, and grew the team from one IC to six.</p>
-            <dl class="facts">
-              <div><dt>Problem</dt><dd>Marketing, Sales, CX and RevOps needed numbers they could plan against. The data model and the metrics had to be built from the ground up.</dd></div>
-              <div><dt>Approach</dt><dd>Brought on Redshift, dbt, Fivetran and Looker, built a Kimball model, and aligned metric definitions across the leadership team.</dd></div>
-              <div><dt>Outcome</dt><dd>Data the org could consume quickly and trust, and a team of six analysts and data engineers.</dd></div>
-            </dl>
-            <a class="more" href="/work/analytics-foundation.html">Read case study →</a>
-          </article>
-          <article class="work-card">
-            <div class="card-head">
-              <p class="tag">Data products · Customer-facing</p>
-              <span class="num">02</span>
-            </div>
-            <h3><a href="/work/data-products.html">Analytics as a customer-facing product</a></h3>
-            <p>Ran a 25-person data org that built analytics for customers as well as for the company.</p>
-            <dl class="facts">
-              <div><dt>Problem</dt><dd>Analytics warehousing ran on Postgres, and the external analytics product needed to be rebuilt and repackaged.</dd></div>
-              <div><dt>Approach</dt><dd>Moved warehousing to Snowflake, rebuilt the external product and how it deploys inside the application, then built a new product on the company’s data.</dd></div>
-              <div><dt>Outcome</dt><dd>More efficient syncing, more bespoke products, and a new data product sold to the largest enterprise customers.</dd></div>
-            </dl>
-            <a class="more" href="/work/data-products.html">Read case study →</a>
-          </article>
-          <article class="work-card">
-            <div class="card-head">
-              <p class="tag">Platform · Pipeline to post-sales</p>
-              <span class="num">03</span>
-            </div>
-            <h3><a href="/work/gtm-engine.html">GTM analytics engine &amp; field delivery</a></h3>
-            <p>Built the analytics backbone for pipeline, sales and post-sales, from warehouse models to seller-facing surfaces.</p>
-            <dl class="facts">
-              <div><dt>Problem</dt><dd>Pipeline, sales and post-sales each had their own reporting and their own definitions, so planning cycles re-argued the numbers.</dd></div>
-              <div><dt>Approach</dt><dd>Consolidated metrics, a shared semantic layer, and delivery into the CRM and field tools, each release with a talk track.</dd></div>
-              <div><dt>Outcome</dt><dd>One trusted backbone for GTM planning and operating reviews.</dd></div>
-            </dl>
-            <a class="more" href="/work/gtm-engine.html">Read case study →</a>
-          </article>
-          <article class="work-card">
-            <div class="card-head">
-              <p class="tag">Scoring · Post-sales</p>
-              <span class="num">04</span>
-            </div>
-            <h3><a href="/work/renewal-health.html">Renewal &amp; health as decision products</a></h3>
-            <p>Turned post-sales risk into field-ready scores with separate adoption and commercial lenses.</p>
-            <dl class="facts">
-              <div><dt>Problem</dt><dd>Composite health scores blended product usage with contract structure, so an account could look healthy for the wrong reasons.</dd></div>
-              <div><dt>Approach</dt><dd>Two separate lenses, adoption and commercial, each with a plain-language talk track and its blind spots stated.</dd></div>
-              <div><dt>Outcome</dt><dd>A standing input to renewal conversations for GTM leadership and customer success.</dd></div>
-            </dl>
-            <a class="more" href="/work/renewal-health.html">Read case study →</a>
-          </article>
-          <article class="work-card">
-            <div class="card-head">
-              <p class="tag">Intelligence · Enterprise accounts</p>
-              <span class="num">05</span>
-            </div>
-            <h3><a href="/work/account-intelligence.html">Account intelligence &amp; intent</a></h3>
-            <p>Connected product and unstructured GTM signal into account-level focus and next-best motion.</p>
-            <dl class="facts">
-              <div><dt>Problem</dt><dd>Product telemetry, call transcripts and deal context lived in separate systems, and static account lists didn’t say where to spend time.</dd></div>
-              <div><dt>Approach</dt><dd>Account-level intelligence combining structured and unstructured signal, plus transparent threshold-based intent scoring.</dd></div>
-              <div><dt>Outcome</dt><dd>Prioritized, explainable focus areas in place of static lists.</dd></div>
-            </dl>
-            <a class="more" href="/work/account-intelligence.html">Read case study →</a>
-          </article>
-          <article class="work-card">
-            <div class="card-head">
-              <p class="tag">Attribution · Marketing to sales</p>
-              <span class="num">06</span>
-            </div>
-            <h3><a href="/work/pipeline-handoff.html">Pipeline trust &amp; marketing ↔ sales handoff</a></h3>
-            <p>Diagnosed where inbound quality died between marketing and sales, and reframed attribution toward commercial value.</p>
-            <dl class="facts">
-              <div><dt>Problem</dt><dd>Sales didn’t trust inbound leads, and stage-based attribution described process rather than value.</dd></div>
-              <div><dt>Approach</dt><dd>A trust diagnosis of scored leads and a value-based attribution framing, written up as decision-ready proposals.</dd></div>
-              <div><dt>Outcome</dt><dd>Proposals with owners and asks that GTM leadership could sequence.</dd></div>
-            </dl>
-            <a class="more" href="/work/pipeline-handoff.html">Read case study →</a>
-          </article>
+        <div class="ledger">
+          <div class="ledger-head" aria-hidden="true">
+            <span>No.</span>
+            <span>Case study</span>
+            <div class="cols"><span>Problem</span><span>Approach</span><span>Outcome</span></div>
+          </div>
+          <ol class="ledger-rows">
+            <li class="ledger-row">
+              <span class="ledger-no">01</span>
+              <div class="ledger-title">
+                <p class="tag">Foundations · Enterprise sales motion</p>
+                <h3><a href="/work/analytics-foundation.html">An analytics function built from zero</a></h3>
+              </div>
+              <dl class="ledger-facts">
+                <div><dt>Problem</dt><dd>Marketing, Sales, CX and RevOps needed numbers they could plan against. The data model and the metrics had to be built from the ground up.</dd></div>
+                <div><dt>Approach</dt><dd>Brought on Redshift, dbt, Fivetran and Looker, built a Kimball model, and aligned metric definitions across the leadership team.</dd></div>
+                <div><dt>Outcome</dt><dd>Data the org could consume quickly and trust, and a team of six analysts and data engineers.</dd></div>
+              </dl>
+            </li>
+            <li class="ledger-row">
+              <span class="ledger-no">02</span>
+              <div class="ledger-title">
+                <p class="tag">Data products · Customer-facing</p>
+                <h3><a href="/work/data-products.html">Analytics as a customer-facing product</a></h3>
+              </div>
+              <dl class="ledger-facts">
+                <div><dt>Problem</dt><dd>Analytics warehousing ran on Postgres, and the external analytics product needed to be rebuilt and repackaged.</dd></div>
+                <div><dt>Approach</dt><dd>Moved warehousing to Snowflake, rebuilt the external product and how it deploys inside the application, then built a new product on the company’s data.</dd></div>
+                <div><dt>Outcome</dt><dd>More efficient syncing, more bespoke products, and a new data product sold to the largest enterprise customers.</dd></div>
+              </dl>
+            </li>
+            <li class="ledger-row">
+              <span class="ledger-no">03</span>
+              <div class="ledger-title">
+                <p class="tag">Platform · Pipeline to post-sales</p>
+                <h3><a href="/work/gtm-engine.html">GTM analytics engine &amp; field delivery</a></h3>
+              </div>
+              <dl class="ledger-facts">
+                <div><dt>Problem</dt><dd>Pipeline, sales and post-sales each had their own reporting and their own definitions, so planning cycles re-argued the numbers.</dd></div>
+                <div><dt>Approach</dt><dd>Consolidated metrics, a shared semantic layer, and delivery into the CRM and field tools, each release with a talk track.</dd></div>
+                <div><dt>Outcome</dt><dd>One trusted backbone for GTM planning and operating reviews.</dd></div>
+              </dl>
+            </li>
+            <li class="ledger-row">
+              <span class="ledger-no">04</span>
+              <div class="ledger-title">
+                <p class="tag">Scoring · Post-sales</p>
+                <h3><a href="/work/renewal-health.html">Renewal &amp; health as decision products</a></h3>
+              </div>
+              <dl class="ledger-facts">
+                <div><dt>Problem</dt><dd>Composite health scores blended product usage with contract structure, so an account could look healthy for the wrong reasons.</dd></div>
+                <div><dt>Approach</dt><dd>Two separate lenses, adoption and commercial, each with a plain-language talk track and its blind spots stated.</dd></div>
+                <div><dt>Outcome</dt><dd>A standing input to renewal conversations for GTM leadership and customer success.</dd></div>
+              </dl>
+            </li>
+            <li class="ledger-row">
+              <span class="ledger-no">05</span>
+              <div class="ledger-title">
+                <p class="tag">Intelligence · Enterprise accounts</p>
+                <h3><a href="/work/account-intelligence.html">Account intelligence &amp; intent</a></h3>
+              </div>
+              <dl class="ledger-facts">
+                <div><dt>Problem</dt><dd>Product telemetry, call transcripts and deal context lived in separate systems, and static account lists didn’t say where to spend time.</dd></div>
+                <div><dt>Approach</dt><dd>Account-level intelligence combining structured and unstructured signal, plus transparent threshold-based intent scoring.</dd></div>
+                <div><dt>Outcome</dt><dd>Prioritized, explainable focus areas in place of static lists.</dd></div>
+              </dl>
+            </li>
+            <li class="ledger-row">
+              <span class="ledger-no">06</span>
+              <div class="ledger-title">
+                <p class="tag">Attribution · Marketing to sales</p>
+                <h3><a href="/work/pipeline-handoff.html">Pipeline trust &amp; marketing ↔ sales handoff</a></h3>
+              </div>
+              <dl class="ledger-facts">
+                <div><dt>Problem</dt><dd>Sales didn’t trust inbound leads, and stage-based attribution described process rather than value.</dd></div>
+                <div><dt>Approach</dt><dd>A trust diagnosis of scored leads and a value-based attribution framing, written up as decision-ready proposals.</dd></div>
+                <div><dt>Outcome</dt><dd>Proposals with owners and asks that GTM leadership could sequence.</dd></div>
+              </dl>
+            </li>
+          </ol>
         </div>
+        <a class="more-link" href="/work/">All case studies →</a>
       </div>
     </section>
 

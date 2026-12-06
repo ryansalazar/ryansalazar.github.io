@@ -8,7 +8,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -47,9 +47,37 @@
         <li><strong>Partners.</strong> Worked with the CTO, the VPs of Engineering, BizOps and RevOps, Finance and GTM leadership.</li>
       </ul>
 
-      <div class="schematic">Postgres → Snowflake → internal analytics (models, metrics, insight)
-                     → external analytics product (rebuilt, redeployed in-app)
-                     → new data product (enterprise customers)</div>
+      <figure class="diagram">
+        <figcaption><b>Fig. 1</b>One warehouse, three products</figcaption>
+        <div class="flow flow--h flow--split">
+          <div class="flow-node">
+            <span class="flow-k">From</span>
+            <span class="flow-t">Postgres</span>
+          </div>
+          <div class="flow-node is-key">
+            <span class="flow-k">To</span>
+            <span class="flow-t">Snowflake</span>
+            <span class="flow-d">Analytics warehouse</span>
+          </div>
+          <div class="flow-stack">
+            <div class="flow-node">
+              <span class="flow-k">Internal</span>
+              <span class="flow-t">Internal analytics</span>
+              <span class="flow-d">Models, metrics, insight</span>
+            </div>
+            <div class="flow-node">
+              <span class="flow-k">External</span>
+              <span class="flow-t">External analytics product</span>
+              <span class="flow-d">Rebuilt, redeployed in-app</span>
+            </div>
+            <div class="flow-node">
+              <span class="flow-k">New</span>
+              <span class="flow-t">New data product</span>
+              <span class="flow-d">Enterprise customers</span>
+            </div>
+          </div>
+        </div>
+      </figure>
 
       <h2>Outcome shape</h2>
       <p>More efficient syncing, more bespoke products for customers, and a new data product positioned within the customer base and sold to the largest enterprises.</p>

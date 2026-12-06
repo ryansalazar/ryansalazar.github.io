@@ -8,7 +8,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -47,9 +47,33 @@
         <li><strong>Team.</strong> Started as an individual contributor and grew the function to six analysts and data engineers.</li>
       </ul>
 
-      <div class="schematic">Sources → Fivetran → Redshift → dbt (Kimball model) → Looker
-                                      ↑
-                     metric definitions agreed with leadership</div>
+      <figure class="diagram">
+        <figcaption><b>Fig. 1</b>The stack, source to consumption</figcaption>
+        <div class="flow flow--h">
+          <div class="flow-node">
+            <span class="flow-k">01 Extract</span>
+            <span class="flow-t">Sources</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">02 Load</span>
+            <span class="flow-t">Fivetran</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">03 Store</span>
+            <span class="flow-t">Redshift</span>
+          </div>
+          <div class="flow-node is-key">
+            <span class="flow-k">04 Model</span>
+            <span class="flow-t">dbt</span>
+            <span class="flow-d">Kimball model</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">05 Serve</span>
+            <span class="flow-t">Looker</span>
+          </div>
+        </div>
+        <p class="flow-note"><b>04</b> Metric definitions agreed with leadership feed the model.</p>
+      </figure>
 
       <h2>Outcome shape</h2>
       <p>A stack and a model the org could consume quickly and trust, one set of metric definitions across leadership, and a function that went from a single IC to a team of six.</p>

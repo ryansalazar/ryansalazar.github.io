@@ -8,7 +8,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -45,11 +45,27 @@
         <li><strong>A talk track</strong> — how a non-analyst explains the object, its limits, and the next step.</li>
       </ol>
 
-      <div class="schematic">Decision → Object → Surface → Talk track
-  ↑           ↑         ↑           ↑
-named      score /    CRM /     enablement
-choice     queue /    review     + limits
-           alert</div>
+      <figure class="diagram">
+        <figcaption><b>Fig. 1</b>The four parts of a decision product</figcaption>
+        <div class="flow flow--h">
+          <div class="flow-node">
+            <span class="flow-k">01 Decision</span>
+            <span class="flow-t">Named choice</span>
+          </div>
+          <div class="flow-node is-key">
+            <span class="flow-k">02 Object</span>
+            <span class="flow-t">Score, queue, alert</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">03 Surface</span>
+            <span class="flow-t">CRM, review</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">04 Talk track</span>
+            <span class="flow-t">Enablement and limits</span>
+          </div>
+        </div>
+      </figure>
 
       <h2>Why dashboards still matter</h2>
       <p>Dashboards are excellent for exploration, QA, and narrative support. They are a poor default for operational decisions. If your roadmap is a queue of “add a tile,” you are optimizing for requester comfort, not field behavior.</p>
