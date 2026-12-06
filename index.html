@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ryan Feather Salazar — GTM Analytics</title>
   <meta name="description" content="Ryan Feather Salazar builds GTM decision systems — scores, engines, and field tools — and leads the analytics orgs that ship them.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ryan Feather Salazar — GTM Analytics">
+  <meta property="og:description" content="I build GTM decision systems — scores, engines, and field tools that help revenue teams act — and I lead the analytics orgs that ship them.">
+  <meta property="og:url" content="https://ryansalazar.github.io/">
+  <meta property="og:image" content="https://ryansalazar.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
@@ -31,8 +40,26 @@
         <p class="meta">Head of GTM Analytics, Miro · Open to leadership roles and selective advisory</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="#contact">Get in touch</a>
-          <a class="btn btn-ghost" href="/work/">Selected work</a>
+          <a class="btn btn-ghost" href="#work">Selected work</a>
         </div>
+        <dl class="scope">
+          <div>
+            <dt>Experience</dt>
+            <dd>Miro · VTS · Culture Amp</dd>
+          </div>
+          <div>
+            <dt>Teams</dt>
+            <dd>Grew one function from a single IC to six. Led a 25-person data org across data engineering, software engineering, data science, analytics and quant.</dd>
+          </div>
+          <div>
+            <dt>Partners</dt>
+            <dd>CTO, CSO and CGO; VPs of Marketing, Engineering, BizOps and RevOps; Finance and GTM leadership.</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Decision products, data modeling and metric design, delivery into the tools stakeholders already use, customer-facing data products.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
@@ -60,34 +87,111 @@
     <section id="work">
       <div class="wrap">
         <p class="section-label">Selected work</p>
-        <h2>Decision systems in market</h2>
-        <p class="section-intro">Case studies from Miro and prior roles. Company names are public; confidential metrics and customer data are not.</p>
+        <h2>From reporting to decision systems</h2>
+        <p class="section-intro">Six pieces of work from my last three roles, roughly in the order they happened. Confidential metrics and customer data are left out. The problem and the approach are what carry over.</p>
         <div class="work-grid">
-          <a class="work-card" href="/work/renewal-health.html">
-            <p class="employer">Miro · Head of GTM Analytics</p>
-            <h3>Renewal &amp; health as decision products</h3>
-            <p>Turned post-sales risk into field-ready scores with clear adoption vs commercial lenses.</p>
-            <span class="more">Read case study →</span>
-          </a>
-          <a class="work-card" href="/work/gtm-engine.html">
-            <p class="employer">Miro · Head of GTM Analytics</p>
-            <h3>GTM analytics engine &amp; field delivery</h3>
-            <p>Built the analytics backbone for pipeline, sales, and post-sales — warehouse to seller surface.</p>
-            <span class="more">Read case study →</span>
-          </a>
-          <a class="work-card" href="/work/account-intelligence.html">
-            <p class="employer">Miro · Head of GTM Analytics</p>
-            <h3>Account intelligence &amp; intent</h3>
+          <article class="work-card">
+            <p class="tag">Foundations · Enterprise sales motion</p>
+            <h3><a href="/work/analytics-foundation.html">An analytics function built from zero</a></h3>
+            <p>Built the stack, the data model and the metrics for an enterprise sales motion, and grew the team from one IC to six.</p>
+            <dl class="facts">
+              <div><dt>Problem</dt><dd>Marketing, Sales, CX and RevOps needed numbers they could plan against. The data model and the metrics had to be built from the ground up.</dd></div>
+              <div><dt>Approach</dt><dd>Brought on Redshift, dbt, Fivetran and Looker, built a Kimball model, and aligned metric definitions across the leadership team.</dd></div>
+              <div><dt>Outcome</dt><dd>Data the org could consume quickly and trust, and a team of six analysts and data engineers.</dd></div>
+            </dl>
+            <a class="more" href="/work/analytics-foundation.html">Read case study →</a>
+          </article>
+          <article class="work-card">
+            <p class="tag">Data products · Customer-facing</p>
+            <h3><a href="/work/data-products.html">Analytics as a customer-facing product</a></h3>
+            <p>Ran a 25-person data org that built analytics for customers as well as for the company.</p>
+            <dl class="facts">
+              <div><dt>Problem</dt><dd>Analytics warehousing ran on Postgres, and the external analytics product needed to be rebuilt and repackaged.</dd></div>
+              <div><dt>Approach</dt><dd>Moved warehousing to Snowflake, rebuilt the external product and how it deploys inside the application, then built a new product on the company’s data.</dd></div>
+              <div><dt>Outcome</dt><dd>More efficient syncing, more bespoke products, and a new data product sold to the largest enterprise customers.</dd></div>
+            </dl>
+            <a class="more" href="/work/data-products.html">Read case study →</a>
+          </article>
+          <article class="work-card">
+            <p class="tag">Platform · Pipeline to post-sales</p>
+            <h3><a href="/work/gtm-engine.html">GTM analytics engine &amp; field delivery</a></h3>
+            <p>Built the analytics backbone for pipeline, sales and post-sales, from warehouse models to seller-facing surfaces.</p>
+            <dl class="facts">
+              <div><dt>Problem</dt><dd>Pipeline, sales and post-sales each had their own reporting and their own definitions, so planning cycles re-argued the numbers.</dd></div>
+              <div><dt>Approach</dt><dd>Consolidated metrics, a shared semantic layer, and delivery into the CRM and field tools, each release with a talk track.</dd></div>
+              <div><dt>Outcome</dt><dd>One trusted backbone for GTM planning and operating reviews.</dd></div>
+            </dl>
+            <a class="more" href="/work/gtm-engine.html">Read case study →</a>
+          </article>
+          <article class="work-card">
+            <p class="tag">Scoring · Post-sales</p>
+            <h3><a href="/work/renewal-health.html">Renewal &amp; health as decision products</a></h3>
+            <p>Turned post-sales risk into field-ready scores with separate adoption and commercial lenses.</p>
+            <dl class="facts">
+              <div><dt>Problem</dt><dd>Composite health scores blended product usage with contract structure, so an account could look healthy for the wrong reasons.</dd></div>
+              <div><dt>Approach</dt><dd>Two separate lenses, adoption and commercial, each with a plain-language talk track and its blind spots stated.</dd></div>
+              <div><dt>Outcome</dt><dd>A standing input to renewal conversations for GTM leadership and customer success.</dd></div>
+            </dl>
+            <a class="more" href="/work/renewal-health.html">Read case study →</a>
+          </article>
+          <article class="work-card">
+            <p class="tag">Intelligence · Enterprise accounts</p>
+            <h3><a href="/work/account-intelligence.html">Account intelligence &amp; intent</a></h3>
             <p>Connected product and unstructured GTM signal into account-level focus and next-best motion.</p>
-            <span class="more">Read case study →</span>
-          </a>
-          <a class="work-card" href="/work/pipeline-handoff.html">
-            <p class="employer">Miro · Head of GTM Analytics</p>
-            <h3>Pipeline trust &amp; marketing ↔ sales handoff</h3>
-            <p>Diagnosed where inbound quality died between marketing and sales — and reframed attribution toward commercial value.</p>
-            <span class="more">Read case study →</span>
-          </a>
+            <dl class="facts">
+              <div><dt>Problem</dt><dd>Product telemetry, call transcripts and deal context lived in separate systems, and static account lists didn’t say where to spend time.</dd></div>
+              <div><dt>Approach</dt><dd>Account-level intelligence combining structured and unstructured signal, plus transparent threshold-based intent scoring.</dd></div>
+              <div><dt>Outcome</dt><dd>Prioritized, explainable focus areas in place of static lists.</dd></div>
+            </dl>
+            <a class="more" href="/work/account-intelligence.html">Read case study →</a>
+          </article>
+          <article class="work-card">
+            <p class="tag">Attribution · Marketing to sales</p>
+            <h3><a href="/work/pipeline-handoff.html">Pipeline trust &amp; marketing ↔ sales handoff</a></h3>
+            <p>Diagnosed where inbound quality died between marketing and sales, and reframed attribution toward commercial value.</p>
+            <dl class="facts">
+              <div><dt>Problem</dt><dd>Sales didn’t trust inbound leads, and stage-based attribution described process rather than value.</dd></div>
+              <div><dt>Approach</dt><dd>A trust diagnosis of scored leads and a value-based attribution framing, written up as decision-ready proposals.</dd></div>
+              <div><dt>Outcome</dt><dd>Proposals with owners and asks that GTM leadership could sequence.</dd></div>
+            </dl>
+            <a class="more" href="/work/pipeline-handoff.html">Read case study →</a>
+          </article>
         </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <p class="section-label">Experience</p>
+        <h2>Three companies, one direction</h2>
+        <p class="section-intro">Move analytics from reporting to impact, deliver it where stakeholders already work, and build predictive products for customers as well as internal teams.</p>
+        <ol class="career">
+          <li>
+            <span class="when">2023 – present</span>
+            <div>
+              <h3>Miro</h3>
+              <p class="role">Head of GTM Analytics</p>
+              <p>Decision systems for pipeline, sales and post-sales: scoring, account intelligence and attribution, delivered into the tools the field uses.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2021 – 2023</span>
+            <div>
+              <h3>VTS</h3>
+              <p class="role">Director of Data Science &amp; Analytics</p>
+              <p>Owned all analytics: data modeling, metric definition and insight generation. Led a team of 25 and shipped analytics products to customers.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2018 – 2021</span>
+            <div>
+              <h3>Culture Amp</h3>
+              <p class="role">Head of GTM Analytics</p>
+              <p>Built the analytics stack, data model and metrics from the ground up for an enterprise sales motion. Started as an IC and grew the team to six.</p>
+            </div>
+          </li>
+        </ol>
+        <p style="margin-top:1.5rem"><a href="/about.html">More about me →</a></p>
       </div>
     </section>
 
@@ -128,17 +232,6 @@
             <p>Selective advisory on GTM decision systems, scoring design, and analytics operating models.</p>
             <a class="btn btn-ghost" href="https://www.linkedin.com/in/ryanfsalazar/">Connect about advisory</a>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="wrap">
-        <p class="section-label">About</p>
-        <h2>Briefly</h2>
-        <div class="about-prose">
-          <p>I’ve spent 10+ years in data — as an IC, in data engineering and data science, and building analytics functions that sit next to the business. Most recently I led GTM Analytics at Miro, partnering with GTM leadership on the systems behind pipeline, sales, and post-sales decisions.</p>
-          <p><a href="/about.html">More about me →</a></p>
         </div>
       </div>
     </section>
