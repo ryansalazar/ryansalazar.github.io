@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="10" fill="#9c4f31"/>
-  <text x="31" y="46" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="42" fill="#fffdf9">R</text>
+  <rect width="64" height="64" rx="10" fill="#1e5a5e"/>
+  <clipPath id="v"><path d="M7.6 25.1C3.4 14.6 12.6 4.4 28.4 2.6Z"/></clipPath>
+  <g transform="translate(8 8) scale(1.5)">
+  <g clip-path="url(#v)" fill="#fffdf9"><rect x="5" width="3.4" height="32"/><rect x="9.8" width="3.4" height="32"/><rect x="14.6" width="3.4" height="32"/><rect x="19.4" width="3.4" height="32"/><rect x="24.2" width="3.4" height="32"/></g>
+  <path d="M4 29 28.2 2.8" fill="none" stroke="#fffdf9" stroke-width="2" stroke-linecap="round"/>
+  </g>
 </svg>

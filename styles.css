@@ -138,20 +138,15 @@ h3 {
 }
 
 .wordmark::before {
-  content: "R";
-  display: grid;
-  place-items: center;
+  content: "";
   width: 1.75rem;
   height: 1.75rem;
-  border-radius: 4px;
-  background: var(--accent);
-  color: #fffdf9;
-  font: italic 600 1.15rem/1 var(--display);
-  padding-bottom: 0.1rem;
+  flex: none;
+  background: url("mark.svg") center / contain no-repeat;
 }
 
 .wordmark:hover {
-  color: var(--accent);
+  color: var(--data);
 }
 
 .nav {
