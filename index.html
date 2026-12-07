@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
   <header class="site-header">
@@ -46,242 +46,137 @@
           </div>
         </div>
         <figure class="diagram hero-diagram">
-          <figcaption><b>Fig. 1</b>A decision system, shown for customer health</figcaption>
-          <div class="with-rail">
-            <div class="flow">
-              <div class="flow-node">
-                <span class="flow-k">01 Sources</span>
-                <span class="chips"><span class="chip">Product usage</span><span class="chip">Contracts</span><span class="chip">Calls</span></span>
-              </div>
-              <div class="flow-node">
-                <span class="flow-k">02 Model</span>
-                <span class="chips"><span class="chip">Adoption lens</span><span class="chip">Commercial lens</span><span class="chip">Agreed definitions</span></span>
-              </div>
-              <div class="flow-node is-key">
-                <span class="flow-k">03 Decision object · Illustrative account</span>
-                <span class="readout">
-                  <span class="readout-row"><span>Adoption</span><b class="tier">Healthy</b></span>
-                  <span class="readout-row"><span>Commercial</span><b class="tier tier--risk">At risk</b></span>
-                </span>
-                <span class="readout-why"><b>Why</b> Seats are falling while usage holds.</span>
-                <span class="readout-why"><b>Can’t see</b> Budget cuts, executive relationships.</span>
-              </div>
-              <div class="flow-node">
-                <span class="flow-k">04 Field surface</span>
-                <span class="chips"><span class="chip">Customer success alert</span><span class="chip">Renewal review</span></span>
-              </div>
-            </div>
-            <div class="rail"><span>Talk track ships with the system</span></div>
+          <figcaption><b>Fig. 1</b>What a decision system hands the field</figcaption>
+          <p class="feed"><b>From</b>product usage, contracts and calls</p>
+          <div class="decision">
+            <p class="decision-k">Customer health · Illustrative account</p>
+            <dl class="readout">
+              <div class="readout-row"><dt>Adoption</dt><dd class="tier">Healthy</dd></div>
+              <div class="readout-row"><dt>Commercial</dt><dd class="tier tier--risk">At risk</dd></div>
+            </dl>
+            <p class="decision-why"><b>Why</b>Seats are falling while usage holds.</p>
+            <p class="decision-limit"><b>What it can’t see</b>Budget cuts, executive relationships.</p>
           </div>
+          <p class="feed feed--to"><b>To</b>a customer success alert and the renewal review, with a talk track</p>
         </figure>
-      </div>
-    </section>
-
-    <section class="spec-band band-sand" aria-label="At a glance">
-      <div class="wrap">
-        <dl class="cols4 spec spec--solo">
-          <div>
-            <dt>Role</dt>
-            <dd>Head of GTM Analytics, Miro. Before that, VTS and Culture Amp.</dd>
-          </div>
-          <div>
-            <dt>Scale</dt>
-            <dd>12 years in data. Three analytics teams built or led, the largest 25 people.</dd>
-          </div>
-          <div>
-            <dt>Partners</dt>
-            <dd>CTO, CSO and CGO; VPs of Marketing, Engineering, BizOps and RevOps; Finance and GTM leadership.</dd>
-          </div>
-          <div>
-            <dt>Focus</dt>
-            <dd>Decision products, AI and predictive models, data modeling and metric design, delivery into the tools stakeholders already use, customer-facing data products.</dd>
-          </div>
-        </dl>
       </div>
     </section>
 
     <section id="work">
       <div class="wrap">
         <p class="section-label">Case studies</p>
-        <h2>From reporting to decision systems</h2>
-        <p class="section-intro">Eight case studies from my last three roles, each led by its result. Customer names and financials are left out.</p>
+        <h2>What I built, and what it changed</h2>
+        <p class="section-intro">Eight case studies from my last three roles, each led by one number from the work. Customer names and financials are left out.</p>
         <div class="ledger">
           <ol class="ledger-rows">
             <li class="ledger-row">
               <span class="ledger-no">01</span>
               <span class="ledger-fig">~4 hrs</span>
               <div class="ledger-title">
-                <p class="tag">Foundations · Enterprise sales motion</p>
                 <h3><a href="/work/analytics-foundation.html">An analytics function built from zero</a></h3>
-                <p>Hours back per person each week on customer prep, once spreadsheets and siloed data gave way to numbers the leadership team had agreed. Our estimate.</p>
+                <p>Sellers and customer success managers each got back about four hours a week of call prep, by our estimate.</p>
               </div>
             </li>
             <li class="ledger-row">
               <span class="ledger-no">02</span>
               <span class="ledger-fig">45×</span>
               <div class="ledger-title">
-                <p class="tag">Platform · Warehouse and modeling</p>
                 <h3><a href="/work/analytics-platform.html">Rebuilding the analytics platform</a></h3>
-                <p>Faster internal reporting. Fifteen minutes became about twenty seconds after a move to Snowflake and a full remodel.</p>
+                <p>Internal reports that took fifteen minutes to load came back in about twenty seconds, after a move to Snowflake and a full remodel.</p>
               </div>
             </li>
             <li class="ledger-row">
               <span class="ledger-no">03</span>
               <span class="ledger-fig">20%</span>
               <div class="ledger-title">
-                <p class="tag">Data products · Customer-facing</p>
                 <h3><a href="/work/data-products.html">A data product customers paid for</a></h3>
-                <p>Of customers bought a new benchmarking and recommendation product within six months of first availability.</p>
+                <p>A fifth of customers bought the new benchmarking and recommendation product within six months of first availability.</p>
               </div>
             </li>
             <li class="ledger-row">
               <span class="ledger-no">04</span>
               <span class="ledger-fig">+6–7</span>
               <div class="ledger-title">
-                <p class="tag">Platform · Pipeline to post-sales</p>
                 <h3><a href="/work/gtm-engine.html">Ending the argument about the numbers</a></h3>
-                <p>More customer meetings a month for heavy users of the AI seller tools built on one agreed go-to-market backbone. Early and correlational.</p>
+                <p>Heavy users of the AI seller tools built on this backbone held six to seven more customer meetings a month than light users. The result is early and correlational.</p>
               </div>
             </li>
             <li class="ledger-row">
               <span class="ledger-no">05</span>
-              <span class="ledger-fig">≈ ⅓</span>
+              <span class="ledger-fig">~1/3</span>
               <div class="ledger-title">
-                <p class="tag">Scoring · Post-sales</p>
                 <h3><a href="/work/renewal-health.html">Two health scores that were really one</a></h3>
-                <p>Of the book flagged by a new commercial lens that the usage score missed, after we split two overlapping scores.</p>
+                <p>The new commercial score flagged about a third of the book that the usage score had missed.</p>
               </div>
             </li>
             <li class="ledger-row">
               <span class="ledger-no">06</span>
               <span class="ledger-fig">9,000+</span>
               <div class="ledger-title">
-                <p class="tag">AI · Enterprise accounts</p>
                 <h3><a href="/work/account-intelligence.html">Telling each seller where to spend time, and why</a></h3>
-                <p>Accounts refreshed daily with AI-synthesized context and an explainable next step.</p>
+                <p>More than 9,000 accounts are refreshed every day with AI-synthesized context and an explainable next step, for about 300 sellers.</p>
               </div>
             </li>
             <li class="ledger-row">
               <span class="ledger-no">07</span>
               <span class="ledger-fig">3 in 4</span>
               <div class="ledger-title">
-                <p class="tag">Attribution · Marketing to sales</p>
                 <h3><a href="/work/pipeline-handoff.html">The paying customers sales never contacted</a></h3>
-                <p>Paying self-serve accounts had never had a sales touch. We found out why and shipped the routing fix.</p>
+                <p>Three in four paying self-serve accounts had never had a sales touch. We found out why and shipped the routing fix.</p>
               </div>
             </li>
             <li class="ledger-row">
               <span class="ledger-no">08</span>
               <span class="ledger-fig">1 <i>→</i> 71</span>
               <div class="ledger-title">
-                <p class="tag">AI · Self-serve analytics</p>
                 <h3><a href="/work/natural-language-analytics.html">An AI analyst that says when it’s guessing</a></h3>
-                <p>How far one answer swung on a guessed definition. The audit became guardrails and an evaluation design.</p>
+                <p>One answer swung from 1 account to 71 depending on the definition the assistant guessed. The audit became guardrails and an evaluation design.</p>
               </div>
             </li>
           </ol>
         </div>
-        <a class="more-link" href="/work/">All case studies →</a>
       </div>
     </section>
 
-    <section id="how" class="band-dark">
+    <section id="how" class="band-sand">
       <div class="wrap">
         <p class="section-label">How I work</p>
-        <h2>Four operating principles</h2>
+        <h2>Four rules I build by</h2>
         <p class="section-intro">I care as much about how a system is explained as how it is built. Talk tracks and honest limits are part of the product. Without them, even good scores become shelfware.</p>
         <ol class="principles principles--4">
           <li>
-            <span class="num">01 / 04</span>
+            <span class="num">01</span>
             <h3>Decision products over dashboards</h3>
             <p>If it doesn’t change a seller’s or leader’s next action, it’s unfinished. Reporting is a means. The product is the decision object: a score, an engine, a field surface.</p>
+            <a class="more-link" href="/writing/decision-products.html">Read the essay →</a>
           </li>
           <li>
-            <span class="num">02 / 04</span>
+            <span class="num">02</span>
             <h3>Separate the lenses</h3>
             <p>Adoption and commercial health are different problems. Mixing them creates confident wrong answers. Keep each lens to its own inputs, then let a person reconcile them. Don’t blend them into one opaque composite.</p>
+            <a class="more-link" href="/writing/two-lenses-health.html">Read the essay →</a>
           </li>
           <li>
-            <span class="num">03 / 04</span>
+            <span class="num">03</span>
             <h3>Talk tracks ship with the system</h3>
             <p>Models don’t land unless stakeholders can explain the “why” in their own words. Enablement is part of delivery, not a follow-up.</p>
+            <a class="more-link" href="/work/renewal-health.html">See it in a case study →</a>
           </li>
           <li>
-            <span class="num">04 / 04</span>
+            <span class="num">04</span>
             <h3>AI inside the system, not on top of it</h3>
             <p>Use AI to read unstructured signal, answer questions and suggest next steps. Keep metric definitions and the final decision with people, and measure answer quality before widening the audience.</p>
+            <a class="more-link" href="/writing/ai-in-decision-systems.html">Read the essay →</a>
           </li>
         </ol>
       </div>
     </section>
 
-    <section id="experience" class="band-sand">
-      <div class="wrap">
-        <p class="section-label">Experience</p>
-        <h2>Three companies, one direction</h2>
-        <p class="section-intro">Move analytics from reporting to impact, deliver it where stakeholders already work, and build predictive products for customers as well as internal teams.</p>
-        <ol class="career">
-          <li>
-            <span class="when">2023 – present</span>
-            <div>
-              <h3>Miro</h3>
-              <p class="role">Head of GTM Analytics</p>
-              <p>Decision systems for pipeline, sales and post-sales: scoring, AI-assisted account intelligence, natural-language analytics and attribution, delivered into the tools the field uses.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2021 – 2023</span>
-            <div>
-              <h3>VTS</h3>
-              <p class="role">Director of Data Science &amp; Analytics</p>
-              <p>Owned all analytics: data modeling, metric definition and insight generation. Led a team of 25 and shipped analytics products to customers.</p>
-            </div>
-          </li>
-          <li>
-            <span class="when">2018 – 2021</span>
-            <div>
-              <h3>Culture Amp</h3>
-              <p class="role">Head of GTM Analytics</p>
-              <p>Built the analytics stack, data model and metrics from the ground up for an enterprise sales motion. Started as an IC and grew the team to six.</p>
-            </div>
-          </li>
-        </ol>
-        <a class="more-link" href="/about.html">More about me →</a>
-      </div>
-    </section>
-
-    <section id="writing">
-      <div class="wrap">
-        <p class="section-label">Writing</p>
-        <h2>Methods</h2>
-        <p class="section-intro">Pattern pieces on how analytics and AI systems should be designed, useful whether you’re hiring for the function or bringing in outside help.</p>
-        <div class="essay-grid essay-grid--3">
-          <a class="essay-card" href="/writing/ai-in-decision-systems.html">
-            <p class="tag">Method essay</p>
-            <h3>Where AI belongs in a decision system</h3>
-            <p>AI is good at three jobs in an analytics stack. Deciding what a metric means isn’t one of them.</p>
-            <span class="more">Read essay →</span>
-          </a>
-          <a class="essay-card" href="/writing/decision-products.html">
-            <p class="tag">Method essay</p>
-            <h3>Decision products vs dashboards</h3>
-            <p>Most GTM analytics orgs drown in Looker. The ones that win ship a small set of decision objects.</p>
-            <span class="more">Read essay →</span>
-          </a>
-          <a class="essay-card" href="/writing/two-lenses-health.html">
-            <p class="tag">Method essay</p>
-            <h3>Two lenses for customer health</h3>
-            <p>Why blending usage and commercial signals creates confident wrong answers, and how to keep them apart.</p>
-            <span class="more">Read essay →</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section id="roles" class="band-dark">
+    <section id="contact" class="band-teal">
+      <svg class="band-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><clipPath id="bm"><path d="M7.6 25.1C3.4 14.6 12.6 4.4 28.4 2.6Z"/></clipPath><g clip-path="url(#bm)"><rect x="5" width="3.4" height="32"/><rect x="9.8" width="3.4" height="32"/><rect x="14.6" width="3.4" height="32"/><rect x="19.4" width="3.4" height="32"/><rect x="24.2" width="3.4" height="32"/></g><path d="M4 29 28.2 2.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <div class="wrap">
         <p class="section-label">Working together</p>
-        <h2>Leadership roles &amp; selective advisory</h2>
+        <h2>Two ways to work with me</h2>
         <div class="dual-cta">
           <div class="cta-panel">
             <h3>For companies hiring</h3>
@@ -294,9 +189,10 @@
             <a class="btn btn-ghost" href="mailto:ryansala@gmail.com?subject=Advisory">Email about advisory</a>
           </div>
         </div>
-        <div class="contact-row" id="contact">
+        <div class="contact-row">
           <a class="big-mail" href="mailto:ryansala@gmail.com">ryansala@gmail.com</a>
           <ul class="contact-list">
+            <li><a href="/about.html">About me</a></li>
             <li><a href="https://www.linkedin.com/in/ryanfsalazar/" rel="noopener noreferrer">LinkedIn</a></li>
             <li><a href="https://github.com/ryansalazar" rel="noopener noreferrer">GitHub</a></li>
           </ul>
