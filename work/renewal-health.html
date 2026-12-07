@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=6">
+  <link rel="stylesheet" href="../styles.css?v=7">
 </head>
 <body>
   <header class="site-header">
@@ -35,6 +35,14 @@
     </div>
 
     <article class="article wrap-narrow">
+      <section class="keyfacts" aria-label="At a glance">
+        <p class="keyfacts-label">At a glance</p>
+        <dl>
+          <div><dt>≈ ⅓</dt><dd>of the book flagged by the commercial score that the usage score missed.</dd></div>
+          <div><dt>0.78 <i>→</i> 0.59</dt><dd>measured accuracy (AUC) before and after we removed an input that leaked the outcome.</dd></div>
+        </dl>
+      </section>
+
       <h2><span class="step">01</span>The business problem</h2>
 
       <p>Post-sales teams had two scores: a health score and a renewal score. On paper they answered different questions. In practice they consumed largely the same usage inputs, so they moved together and sometimes gave competing recommendations for the same account. That created false certainty. A heavily discounted, under-used account could look healthy for the wrong reasons, and a high-usage account on a fragile contract could look fine until renewal.</p>
@@ -55,7 +63,7 @@
         <li><strong>Points, not a black box.</strong> The commercial score is a transparent points scorecard, not a machine-learning model, so a customer success manager can read why an account scored the way it did.</li>
         <li><strong>Validated on history.</strong> Weights were derived from past renewal outcomes and tested against them.</li>
         <li><strong>An override, not an input.</strong> A notice of non-renewal is a precise signal but a rare one. We kept it out of the score and used it as an override that escalates the account directly.</li>
-        <li><strong>A rebuild we chose to do.</strong> The first version looked much stronger than it was, because one input leaked information about the outcome. We stripped it out and rebuilt. The honest version predicts about as well as usage does. Its value is that it tells you something different, and something you can act on.</li>
+        <li><strong>A rebuild we chose to do.</strong> The first version looked much stronger than it was, because one input leaked information about the outcome. We stripped it out and rebuilt. Measured accuracy (AUC) went from 0.78 to 0.59. The honest version predicts about as well as usage does. Its value is that it tells you something different, and something you can act on.</li>
       </ul>
 
       <figure class="diagram">
@@ -96,6 +104,8 @@
       <h2><span class="step">05</span>What changed</h2>
 
       <p>The adoption score became one of the most trusted models the team had, and a standing input to renewal conversations for GTM leadership and customer success. The durable win wasn’t a single number. It was a shared, explainable frame that sellers and leaders could argue with productively.</p>
+
+      <p>On raw accuracy the commercial score was no better than the usage score, and we said so. We shouldn’t sell it as a stronger predictor. Its value is that the two barely overlap, so the commercial lens flags about a third of the book the usage view misses. Reading both together is better than either alone.</p>
 
       <h2><span class="step">06</span>Honest limitations</h2>
 

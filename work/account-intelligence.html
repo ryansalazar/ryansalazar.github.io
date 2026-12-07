@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=6">
+  <link rel="stylesheet" href="../styles.css?v=7">
 </head>
 <body>
   <header class="site-header">
@@ -35,6 +35,14 @@
     </div>
 
     <article class="article wrap-narrow">
+      <section class="keyfacts" aria-label="At a glance">
+        <p class="keyfacts-label">At a glance</p>
+        <dl>
+          <div><dt>9,000+</dt><dd>accounts covered by the production engine, refreshed daily for about 300 sellers.</dd></div>
+          <div><dt>~25%</dt><dd>of candidate recommendations withheld by the guardrails in the next-best-action layer.</dd></div>
+        </dl>
+      </section>
+
       <h2><span class="step">01</span>The business problem, and the bet</h2>
 
       <p>Enterprise sellers own a lot of surface area: a full book of accounts, each at a different point in its lifecycle. The signal to act well was scattered across the CRM, product usage, finance and call notes. We had the metrics. What we were missing was the customer’s voice. Static account lists and generic priority scores didn’t answer the real question: <em>where should this rep spend time next, and why?</em></p>
@@ -100,7 +108,9 @@
 
       <h2><span class="step">05</span>What we heard, and what changed</h2>
 
-      <p>Teams moved from static account lists toward prioritized, explainable focus areas. The reps who reviewed it were direct about what was missing, and that feedback shaped the next round.</p>
+      <p>Teams moved from static account lists toward prioritized, explainable focus areas. The production engine ran daily across more than 9,000 accounts for about 300 sellers. In the next-best-action layer, the guardrails withheld about a quarter of candidate recommendations instead of putting them in front of a rep.</p>
+
+      <p>The reps who reviewed it were direct about what was missing, and that feedback shaped the next round.</p>
 
       <dl class="heard">
         <dt>“Not incorrect, but the action is a bit vague.”</dt>

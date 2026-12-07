@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
   <header class="site-header">
@@ -146,7 +146,7 @@
       <div class="wrap">
         <p class="section-label">Selected work</p>
         <h2>From reporting to decision systems</h2>
-        <p class="section-intro">Seven pieces of work from my last three roles, roughly in the order they happened. Confidential metrics and customer data are left out. The problem and the approach are what carry over.</p>
+        <p class="section-intro">Eight pieces of work from my last three roles, roughly in the order they happened. Customer names and financials are left out. The problem and the approach are what carry over.</p>
         <div class="ledger">
           <div class="ledger-head" aria-hidden="true">
             <span>No.</span>
@@ -161,25 +161,37 @@
                 <h3><a href="/work/analytics-foundation.html">An analytics function built from zero</a></h3>
               </div>
               <dl class="ledger-facts">
-                <div><dt>Problem</dt><dd>Marketing, Sales, CX and RevOps needed numbers they could plan against. The data model and the metrics had to be built from the ground up.</dd></div>
-                <div><dt>Approach</dt><dd>Brought on Redshift, dbt, Fivetran and Looker, built a Kimball model, and aligned metric definitions across the leadership team.</dd></div>
-                <div><dt>Outcome</dt><dd>Data the org could consume quickly and trust, and a team of six analysts and data engineers.</dd></div>
+                <div><dt>Problem</dt><dd>Teams ran on spreadsheets and siloed data, and the inputs behind the metrics leadership wanted weren’t agreed.</dd></div>
+                <div><dt>Approach</dt><dd>Brought on Redshift, dbt, Fivetran and Looker, built a Kimball model, and settled the definitions in two months of leadership sessions.</dd></div>
+                <div><dt>Outcome</dt><dd>One set of inputs from leadership down, about four hours a week back per person on customer prep, and a team of six.</dd></div>
               </dl>
             </li>
             <li class="ledger-row">
               <span class="ledger-no">02</span>
               <div class="ledger-title">
-                <p class="tag">Data products · Customer-facing</p>
-                <h3><a href="/work/data-products.html">Analytics as a customer-facing product</a></h3>
+                <p class="tag">Platform · Warehouse and modeling</p>
+                <h3><a href="/work/analytics-platform.html">Rebuilding the analytics platform</a></h3>
               </div>
               <dl class="ledger-facts">
-                <div><dt>Problem</dt><dd>Analytics warehousing ran on Postgres, and the external analytics product needed to be rebuilt and repackaged.</dd></div>
-                <div><dt>Approach</dt><dd>Moved warehousing to Snowflake, rebuilt the external product and how it deploys inside the application, then built a new product on the company’s data.</dd></div>
-                <div><dt>Outcome</dt><dd>More efficient syncing, more bespoke products, and a new data product sold to the largest enterprise customers.</dd></div>
+                <div><dt>Problem</dt><dd>Analytics ran on Postgres, and internal reporting took fifteen minutes or more to load.</dd></div>
+                <div><dt>Approach</dt><dd>Lifted warehousing onto Snowflake, then remodelled everything from one big table to Data Vault and rebuilt the customer analytics product.</dd></div>
+                <div><dt>Outcome</dt><dd>Reporting that loads in about twenty seconds, and a platform ready to carry a new product.</dd></div>
               </dl>
             </li>
             <li class="ledger-row">
               <span class="ledger-no">03</span>
+              <div class="ledger-title">
+                <p class="tag">Data products · Customer-facing</p>
+                <h3><a href="/work/data-products.html">A data product customers paid for</a></h3>
+              </div>
+              <dl class="ledger-facts">
+                <div><dt>Problem</dt><dd>Customers had analytics on their own portfolios, but not the market around them.</dd></div>
+                <div><dt>Approach</dt><dd>Benchmarks on pooled, de-identified data plus an ML recommendation engine in the app, shaped with design partners.</dd></div>
+                <div><dt>Outcome</dt><dd>Bought by 20% of customers, almost all large enterprise, within six months of first availability.</dd></div>
+              </dl>
+            </li>
+            <li class="ledger-row">
+              <span class="ledger-no">04</span>
               <div class="ledger-title">
                 <p class="tag">Platform · Pipeline to post-sales</p>
                 <h3><a href="/work/gtm-engine.html">GTM analytics engine &amp; field delivery</a></h3>
@@ -187,11 +199,11 @@
               <dl class="ledger-facts">
                 <div><dt>Problem</dt><dd>Pipeline, sales and post-sales each had their own reporting and their own definitions, so planning cycles re-argued the numbers.</dd></div>
                 <div><dt>Approach</dt><dd>Consolidated metrics, a shared semantic layer, and delivery into the CRM and field tools, each release with a talk track.</dd></div>
-                <div><dt>Outcome</dt><dd>One trusted backbone for GTM planning and operating reviews.</dd></div>
+                <div><dt>Outcome</dt><dd>One trusted backbone for planning. Heavy users of the AI seller tools built on it booked six to seven more meetings a month.</dd></div>
               </dl>
             </li>
             <li class="ledger-row">
-              <span class="ledger-no">04</span>
+              <span class="ledger-no">05</span>
               <div class="ledger-title">
                 <p class="tag">Scoring · Post-sales</p>
                 <h3><a href="/work/renewal-health.html">Renewal &amp; health as decision products</a></h3>
@@ -199,11 +211,11 @@
               <dl class="ledger-facts">
                 <div><dt>Problem</dt><dd>Two post-sales scores used largely the same usage inputs, so an account could look healthy for the wrong reasons.</dd></div>
                 <div><dt>Approach</dt><dd>Two separate lenses, adoption and commercial, with a transparent points scorecard, a plain-language talk track and the blind spots stated.</dd></div>
-                <div><dt>Outcome</dt><dd>A standing input to renewal conversations for GTM leadership and customer success.</dd></div>
+                <div><dt>Outcome</dt><dd>A standing input to renewal conversations, and a commercial lens that flags about a third of the book the usage view misses.</dd></div>
               </dl>
             </li>
             <li class="ledger-row">
-              <span class="ledger-no">05</span>
+              <span class="ledger-no">06</span>
               <div class="ledger-title">
                 <p class="tag">AI · Enterprise accounts</p>
                 <h3><a href="/work/account-intelligence.html">Account intelligence &amp; intent</a></h3>
@@ -211,11 +223,11 @@
               <dl class="ledger-facts">
                 <div><dt>Problem</dt><dd>Product telemetry, call transcripts and deal context lived in separate systems, and static account lists didn’t say where to spend time.</dd></div>
                 <div><dt>Approach</dt><dd>AI synthesis of calls and deal context joined to structured data, transparent threshold-based intent scoring, and generated next-best-action recommendations.</dd></div>
-                <div><dt>Outcome</dt><dd>Prioritized, explainable focus areas in place of static lists.</dd></div>
+                <div><dt>Outcome</dt><dd>Explainable focus areas in place of static lists, refreshed daily across more than 9,000 accounts.</dd></div>
               </dl>
             </li>
             <li class="ledger-row">
-              <span class="ledger-no">06</span>
+              <span class="ledger-no">07</span>
               <div class="ledger-title">
                 <p class="tag">Attribution · Marketing to sales</p>
                 <h3><a href="/work/pipeline-handoff.html">Pipeline trust &amp; marketing ↔ sales handoff</a></h3>
@@ -223,11 +235,11 @@
               <dl class="ledger-facts">
                 <div><dt>Problem</dt><dd>Sales didn’t trust inbound leads, and stage-based attribution described process rather than value.</dd></div>
                 <div><dt>Approach</dt><dd>A trust diagnosis of scored leads and a value-based attribution framing, written up as decision-ready proposals.</dd></div>
-                <div><dt>Outcome</dt><dd>Proposals with owners and asks that GTM leadership could sequence.</dd></div>
+                <div><dt>Outcome</dt><dd>Three in four paying accounts had never had a sales touch. The routing change that fixes it shipped.</dd></div>
               </dl>
             </li>
             <li class="ledger-row">
-              <span class="ledger-no">07</span>
+              <span class="ledger-no">08</span>
               <div class="ledger-title">
                 <p class="tag">AI · Self-serve analytics</p>
                 <h3><a href="/work/natural-language-analytics.html">Natural-language analytics people can trust</a></h3>
@@ -235,7 +247,7 @@
               <dl class="ledger-facts">
                 <div><dt>Problem</dt><dd>People wanted plain-language answers from the warehouse, but an AI assistant’s made-up answer looks exactly as polished as a correct one.</dd></div>
                 <div><dt>Approach</dt><dd>Audited real sessions query by query, then wrote guardrail rules on top of the semantic layer and designed an evaluation loop.</dd></div>
-                <div><dt>Outcome</dt><dd>A clear picture of where the assistant can be trusted, a rulebook to close the gap, and an evaluation loop ready to build.</dd></div>
+                <div><dt>Outcome</dt><dd>A clear picture of where the assistant can be trusted (one answer swung from 1 to 71), a rulebook, and an evaluation loop ready to build.</dd></div>
               </dl>
             </li>
           </ol>

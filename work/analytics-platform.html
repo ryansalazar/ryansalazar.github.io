@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rebuilding the analytics platform — Ryan Feather Salazar</title>
+  <meta name="description" content="Moving analytics from Postgres to Snowflake, remodelling from one big table to Data Vault, and taking internal reporting from fifteen minutes to twenty seconds.">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=7">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="wordmark" href="/">Ryan Feather Salazar</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/work/" aria-current="page">Work</a>
+        <a href="/writing/">Writing</a>
+        <a href="/about.html">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="wrap-narrow">
+        <p class="crumb"><a href="/">Home</a> / <a href="/work/">Work</a> / Analytics platform</p>
+        <h1>Rebuilding the analytics platform</h1>
+        <p class="subtitle">Moved analytics off Postgres onto Snowflake, remodelled everything from one big table to Data Vault, and rebuilt the customer analytics product on top.</p>
+        <p class="meta-line">Platform · Warehouse and modeling</p>
+      </div>
+    </div>
+
+    <article class="article wrap-narrow">
+      <section class="keyfacts" aria-label="At a glance">
+        <p class="keyfacts-label">At a glance</p>
+        <dl>
+          <div><dt>15 min <i>→</i> 20 s</dt><dd>to load internal reporting, before and after.</dd></div>
+          <div><dt>25</dt><dd>people across data engineering, software engineering, data science, analytics and quant.</dd></div>
+        </dl>
+      </section>
+
+      <h2><span class="step">01</span>The business problem</h2>
+      <p>I owned all analytics here: data modeling, metric definition and insight generation for internal teams, plus the analytics product customers used. All of it ran on Postgres, a database that isn’t built for that kind of query load. Reporting took fifteen minutes to load at minimum, and some critical information wouldn’t load at all. Internal teams were the ones waiting.</p>
+
+      <h2><span class="step">02</span>Getting to alignment</h2>
+      <ul>
+        <li><strong>Who.</strong> The CTO, the VPs of Engineering, BizOps and RevOps, Finance and GTM leadership.</li>
+        <li><strong>Cost versus value.</strong> The obvious trade-off. A new warehouse is a real cost and it had to earn it.</li>
+        <li><strong>The harder one.</strong> Critical internal reporting versus customer value. We put customer value first, though the two weren’t mutually exclusive.</li>
+        <li><strong>The team.</strong> 25 people across data engineering, software engineering, data science, analytics and quant.</li>
+      </ul>
+
+      <h2><span class="step">03</span>Building it</h2>
+      <ul>
+        <li><strong>Lift and shift first.</strong> Moved analytics warehousing from Postgres to Snowflake as it was.</li>
+        <li><strong>Then a full remodel.</strong> Rebuilt the data model from one big table to Data Vault. This was an entire revamp of our modeling, and every bit of reporting was rebuilt on top of it.</li>
+        <li><strong>The customer product.</strong> Rebuilt and repackaged the customer-facing analytics product, including how it deploys inside the core application.</li>
+      </ul>
+
+      <figure class="diagram">
+        <figcaption><b>Fig. 1</b>Move first, then remodel</figcaption>
+        <div class="flow flow--h">
+          <div class="flow-node">
+            <span class="flow-k">From</span>
+            <span class="flow-t">Postgres</span>
+            <span class="flow-d">Reports at 15 minutes or more</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">01 Lift and shift</span>
+            <span class="flow-t">Snowflake</span>
+          </div>
+          <div class="flow-node is-key">
+            <span class="flow-k">02 Remodel</span>
+            <span class="flow-t">Data Vault</span>
+            <span class="flow-d">From one big table</span>
+          </div>
+          <div class="flow-node">
+            <span class="flow-k">03 Serve</span>
+            <span class="flow-t">Reporting and product</span>
+            <span class="flow-d">About 20 seconds</span>
+          </div>
+        </div>
+      </figure>
+
+      <h2><span class="step">04</span>Getting it to the people who use it</h2>
+      <p>There were two sets of consumers. Internal teams got all of their reporting from the new model. Customers got the rebuilt analytics product inside the application they already used.</p>
+
+      <h2><span class="step">05</span>What changed</h2>
+      <p>Internal reporting went from fifteen minutes or more to about twenty seconds. Syncing got more efficient and we could build more bespoke products for customers. It also gave us a platform that could carry something new: <a href="/work/data-products.html">a data product built on the company’s pooled data</a>.</p>
+
+      <h2>Reusable pattern</h2>
+      <p class="callout">Move first, remodel second. The lift and shift stops the pain. The remodel is what makes the platform worth building on.</p>
+
+      <a class="back-link" href="/work/">← All work</a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>© <span id="y"></span> Ryan Feather Salazar</span>
+      <span>Analytics · AI · Business impact</span>
+    </div>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

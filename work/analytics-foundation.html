@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=6">
+  <link rel="stylesheet" href="../styles.css?v=7">
 </head>
 <body>
   <header class="site-header">
@@ -29,32 +29,38 @@
       <div class="wrap-narrow">
         <p class="crumb"><a href="/">Home</a> / <a href="/work/">Work</a> / Analytics foundation</p>
         <h1>An analytics function built from zero</h1>
-        <p class="subtitle">Built the stack, the data model and the metrics for an enterprise sales motion, and grew the team from one IC to six.</p>
+        <p class="subtitle">Replaced spreadsheets and siloed data with a stack, a data model and metrics the leadership team agreed on, and grew the team from one IC to six.</p>
         <p class="meta-line">Foundations · Enterprise sales motion</p>
       </div>
     </div>
 
     <article class="article wrap-narrow">
-      <h2><span class="step">01</span>The business problem</h2>
+      <section class="keyfacts" aria-label="At a glance">
+        <p class="keyfacts-label">At a glance</p>
+        <dl>
+          <div><dt>~4 hrs</dt><dd>a week saved per person on customer prep, mainly account executives and customer success managers. Our estimate.</dd></div>
+          <div><dt>2 months</dt><dd>of leadership sessions to settle the inputs behind CAC and CLTV.</dd></div>
+          <div><dt>1 <i>→</i> 6</dt><dd>analysts and data engineers, over about two and a half years.</dd></div>
+        </dl>
+      </section>
 
-      <p>The company sold through an enterprise sales motion. Marketing, Sales, CX and RevOps each needed numbers they could plan against, and the leadership team needed to be looking at the same ones. None of that existed yet. The data model and the metrics had to be built from the ground up, and I started as the only analyst.</p>
+      <h2><span class="step">01</span>The business problem</h2>
+      <p>The company sold through an enterprise sales motion, and the teams running it were working from spreadsheets, half-built intelligence and siloed data. Marketing, Sales, CX and RevOps each had numbers. They weren’t the same numbers. The data model and the metrics had to be built from the ground up, and I started as the only analyst.</p>
 
       <h2><span class="step">02</span>Getting to alignment</h2>
-
-      <p>A new stack doesn’t settle what a metric means. So the alignment work ran alongside the build, not after it.</p>
-
+      <p>The data was there. What wasn’t aligned was the inputs. Nobody argued about whether the metrics mattered. The argument was about what went into them.</p>
       <ul>
+        <li><strong>Where it started.</strong> Sales velocity and marketing attribution. Those were the first two we had to line up.</li>
+        <li><strong>The real ask.</strong> What leadership actually wanted was CAC and CLTV. You can’t get to either one until the inputs underneath are agreed.</li>
+        <li><strong>How we settled it.</strong> A series of leadership sessions over two months, working through the critical definitions.</li>
         <li><strong>Who.</strong> The VPs of Marketing, the CSO and CGO, the Marketing, Sales and CX orgs, and RevOps.</li>
-        <li><strong>What we agreed.</strong> The data modeling strategy, and one definition per metric, first across the leadership team and then across the wider org.</li>
-        <li><strong>Why it came first.</strong> A dimensional model is only as useful as the definitions people have signed up to.</li>
       </ul>
 
       <h2><span class="step">03</span>Building it</h2>
-
       <ul>
         <li><strong>Stack.</strong> Brought on Redshift, dbt, Fivetran and Looker.</li>
         <li><strong>Model.</strong> Built a Kimball dimensional model so teams could consume data quickly, reliably and correctly.</li>
-        <li><strong>Team.</strong> Grew the function from a single IC to six analysts and data engineers.</li>
+        <li><strong>Team.</strong> Grew the function from a single IC to six analysts and data engineers. That took about two and a half years.</li>
       </ul>
 
       <figure class="diagram">
@@ -86,15 +92,22 @@
       </figure>
 
       <h2><span class="step">04</span>Getting it to the people who use it</h2>
-
-      <p>The model was built for consumption. Teams got to the data through Looker, on top of the agreed definitions. The aim was simple: a number should mean the same thing in a marketing review as it does in a sales one.</p>
+      <ul>
+        <li><strong>From leadership down.</strong> We built the critical reporting for the leadership team first and worked downward from there, so a number in a team review matched the one leadership saw.</li>
+        <li><strong>Two QBR packs.</strong> One for internal reviews and one for account teams to take to customers. They were two different solutions, built with leadership and Enablement, along with the critical metrics for each customer.</li>
+        <li><strong>Office hours.</strong> We held them consistently, so people had a regular place to bring questions.</li>
+      </ul>
 
       <h2><span class="step">05</span>What changed</h2>
-
-      <p>A stack and a model the org could consume quickly and trust, one set of metric definitions across leadership, and a function that went from a single IC to a team of six.</p>
+      <ul>
+        <li><strong>Time back.</strong> Account executives and customer success managers saved at least four hours a week each on customer-call prep and adoption research. That is our estimate from the time, not a measured figure.</li>
+        <li><strong>A better-informed team.</strong> The go-to-market team went into customer conversations with data, and hit its benchmarks for customer calls. We tracked that through call data.</li>
+        <li><strong>One set of inputs.</strong> Sales velocity, attribution, CAC and CLTV were built on definitions the leadership team had agreed.</li>
+        <li><strong>A function.</strong> One analyst became a team of six, with a stack and a model underneath it.</li>
+      </ul>
 
       <h2>Reusable pattern</h2>
-      <p class="callout">Agree the metrics with leadership while you build the model, not after. A dimensional model is only as useful as the definitions people have signed up to.</p>
+      <p class="callout">Agree the inputs with leadership while you build the model, not after. A dimensional model is only as useful as the definitions people have signed up to.</p>
 
       <a class="back-link" href="/work/">← All work</a>
     </article>
