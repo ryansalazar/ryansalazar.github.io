@@ -152,22 +152,29 @@ h3 {
 .nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.5rem;
+  gap: 1.6rem;
   font-family: var(--mono);
-  font-size: 0.8rem;
+  font-size: 0.84rem;
   font-weight: 500;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
 .nav a {
-  color: var(--ink-muted);
+  color: var(--ink);
   text-decoration: none;
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
 }
 
-.nav a:hover,
+.nav a:hover {
+  color: var(--data);
+  border-bottom-color: var(--data-soft);
+}
+
 .nav a[aria-current="page"] {
-  color: var(--ink);
+  border-bottom-color: var(--data);
 }
 
 @media (max-width: 520px) {
@@ -917,6 +924,24 @@ section {
   color: var(--data);
 }
 
+.ledger-row::after {
+  content: "Read case study →";
+  grid-column: 2;
+  margin-top: 0.3rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--data);
+}
+
+.ledger-row:hover::after {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
 .ledger-title p:not(.tag) {
   margin: 0;
   max-width: 36rem;
@@ -927,22 +952,16 @@ section {
 
 @media (min-width: 820px) {
   .ledger-row {
-    grid-template-columns: 3.25rem 13.5rem minmax(0, 1fr) 2rem;
+    grid-template-columns: 3.25rem 13.5rem minmax(0, 1fr) 10rem;
     column-gap: 0;
     padding: 1.7rem 0 1.8rem;
   }
 
   .ledger-row::after {
-    content: "→";
+    grid-column: auto;
     justify-self: end;
-    padding-top: 0.55rem;
-    font-family: var(--mono);
-    color: var(--rule-strong);
-    transition: color 0.15s ease;
-  }
-
-  .ledger-row:hover::after {
-    color: var(--data);
+    margin-top: 0;
+    padding-top: 0.85rem;
   }
 
   .ledger-row:hover {
@@ -1408,6 +1427,66 @@ section {
   text-decoration: underline;
 }
 
+.pager {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 3.25rem;
+  padding-top: 1.75rem;
+  border-top: 2px solid var(--ink);
+}
+
+.article .pager-link {
+  display: block;
+  padding: 1rem 1.15rem 1.1rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease;
+}
+
+.pager-link span {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--data);
+}
+
+.pager-link b {
+  display: block;
+  margin-top: 0.35rem;
+  font-family: var(--display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.article .pager-link:hover {
+  border-color: var(--data);
+}
+
+.pager-link:hover b {
+  color: var(--data);
+}
+
+.pager + .back-link {
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 620px) {
+  .pager {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pager-link--next {
+    text-align: right;
+  }
+}
+
 .index-list {
   list-style: none;
   padding: 0;
@@ -1442,8 +1521,46 @@ section {
   text-decoration: none;
 }
 
-.index-list h2 a:hover {
+.index-list li:hover h2 a {
   color: var(--data);
+}
+
+.index-list--cases li,
+.index-list--essays li {
+  position: relative;
+}
+
+.index-list--cases h2 a::after,
+.index-list--essays h2 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.index-list--cases li::after,
+.index-list--essays li::after {
+  display: block;
+  margin-top: 0.8rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--data);
+}
+
+.index-list--cases li::after {
+  content: "Read case study →";
+}
+
+.index-list--essays li::after {
+  content: "Read essay →";
+}
+
+.index-list--cases li:hover::after,
+.index-list--essays li:hover::after {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
 }
 
 .index-list p {
