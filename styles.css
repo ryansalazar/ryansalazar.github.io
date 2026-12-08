@@ -1425,6 +1425,279 @@ section {
   color: var(--ink-muted);
 }
 
+/* Case studies: text keeps to the reading column, figures and grids break out of it */
+@media (min-width: 1040px) {
+  .article .wide {
+    margin-inline: -8rem;
+  }
+
+  .keyfacts.wide dt {
+    font-size: 2.4rem;
+  }
+}
+
+.article > h3 {
+  font-size: 1.4rem;
+  margin: 2.5rem 0 0.6rem;
+}
+
+.article .pull {
+  position: relative;
+  margin: 2.25rem 0 2.25rem;
+  padding-top: 1.15rem;
+  font-family: var(--display);
+  font-size: clamp(1.5rem, 3.2vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.018em;
+}
+
+.article h2 + .pull {
+  margin-top: 1.4rem;
+}
+
+.pull::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2.75rem;
+  height: 3px;
+  background: var(--accent);
+}
+
+/* Parallel points, as a grid */
+.points {
+  display: grid;
+  gap: 1.75rem 2.75rem;
+  margin: 1.75rem 0 2.5rem;
+}
+
+@media (min-width: 700px) {
+  .points--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1040px) {
+  .points--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.point {
+  border-top: 2px solid var(--ink);
+  padding-top: 1rem;
+}
+
+.article .point h3,
+.article .steps h3 {
+  font-size: 1.3rem;
+  line-height: 1.22;
+  margin: 0 0 0.45rem;
+}
+
+.article .point p,
+.article .steps p {
+  margin: 0;
+  font-size: 1.03rem;
+  line-height: 1.55;
+}
+
+/* A sequence, as numbered steps */
+.article .steps {
+  list-style: none;
+  counter-reset: step;
+  display: grid;
+  gap: 2rem;
+  margin-block: 2.25rem 2.5rem;
+  padding: 0;
+}
+
+.article .steps li {
+  counter-increment: step;
+  position: relative;
+  margin: 0;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--data);
+}
+
+.steps li::before {
+  content: counter(step, decimal-leading-zero);
+  position: absolute;
+  top: -0.75rem;
+  left: 0;
+  padding-right: 0.6rem;
+  background: var(--bg);
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  color: var(--data);
+}
+
+@media (min-width: 760px) {
+  .article .steps {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+  }
+
+  .steps li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: -4.5px;
+    right: 0;
+    width: 8px;
+    height: 8px;
+    border-top: 1px solid var(--data);
+    border-right: 1px solid var(--data);
+    transform: rotate(45deg);
+  }
+}
+
+/* Limitations: the same dashed rule as "what it can't see" in the hero card */
+.limits {
+  display: grid;
+  gap: 1.5rem 2.75rem;
+  margin: 1.5rem 0 2.5rem;
+  padding: 1.5rem 1.6rem 1.7rem;
+  background: var(--bg-sand);
+  border-top: 2px dashed var(--data);
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+@media (min-width: 700px) {
+  .limits--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1040px) {
+  .limits--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .limits.wide {
+    padding: 1.75rem 2rem 2rem;
+  }
+}
+
+.limits dt {
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.limits dd {
+  margin: 0.45rem 0 0;
+  font-size: 1.03rem;
+  line-height: 1.55;
+}
+
+.article .limits p {
+  margin: 0;
+}
+
+/* Small charts inside a figure */
+.bars {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.bar-row,
+.bar-track,
+.bar {
+  display: block;
+}
+
+.bar-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.97rem;
+  line-height: 1.35;
+}
+
+.bar-head b {
+  font-family: var(--mono);
+  font-size: 1.05rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.bar-track {
+  position: relative;
+  height: 1.15rem;
+  margin-top: 0.4rem;
+  background: var(--bg-sand);
+  border-radius: 2px;
+}
+
+.bar {
+  height: 100%;
+  min-width: 3px;
+  background: var(--rule-strong);
+  border-radius: 2px;
+}
+
+.bar--key {
+  background: var(--data);
+}
+
+.bar-mark {
+  position: absolute;
+  top: -0.3rem;
+  bottom: -0.3rem;
+  left: 50%;
+  border-left: 1px dashed var(--ink);
+}
+
+.units {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.unit {
+  display: inline-block;
+  flex: none;
+  width: 1.35rem;
+  height: 1.35rem;
+  border: 1.5px solid var(--data);
+  border-radius: 2px;
+  background: var(--bg-elevated);
+}
+
+.unit--on {
+  background: var(--data);
+}
+
+.diagram .legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.75rem;
+  margin: 1rem 0 0;
+  font-size: 0.97rem;
+}
+
+.legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legend .unit {
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
+.legend b {
+  font-family: var(--mono);
+  font-weight: 500;
+}
+
 .heard {
   margin: 1.25rem 0 1.5rem;
 }

@@ -5,11 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Two health scores that were really one — Ryan Feather Salazar</title>
   <meta name="description" content="Turning post-sales risk into field-ready scores with separate adoption and commercial lenses.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Two health scores that were really one — Ryan Feather Salazar">
+  <meta property="og:description" content="Turning post-sales risk into field-ready scores with separate adoption and commercial lenses.">
+  <meta property="og:url" content="https://ryansalazar.github.io/work/renewal-health.html">
+  <meta property="og:image" content="https://ryansalazar.github.io/og.png?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../styles.css?v=11">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +43,7 @@
     </div>
 
     <article class="article wrap-narrow">
-      <section class="keyfacts" aria-label="At a glance">
+      <section class="keyfacts wide" aria-label="At a glance">
         <p class="keyfacts-label">At a glance</p>
         <dl>
           <div><dt>~1/3</dt><dd>of the book flagged by the commercial score that the usage score missed.</dd></div>
@@ -51,11 +59,11 @@
 
       <p>The first job was to show the overlap, not argue about it. We compared the scores against each other and against historical renewals. The renewal score mostly tracked the usage score, and that made the case for a split better than an opinion could.</p>
 
-      <ul>
-        <li><strong>A bright line.</strong> Seat count and seat trend belong to the commercial lens. Active users divided by seats belongs to the adoption lens. Each input lives in one place.</li>
-        <li><strong>An honest name.</strong> A score with no usage in it measures commercial health, not the probability of renewal. So we renamed it.</li>
-        <li><strong>Sentiment stays separate.</strong> Calls, surveys and support history became their own score, joined to the other two at reporting time and never fed in as an input.</li>
-      </ul>
+      <div class="points points--3 wide">
+        <div class="point"><h3>A bright line</h3><p>Seat count and seat trend belong to the commercial lens. Active users divided by seats belongs to the adoption lens. Each input lives in one place.</p></div>
+        <div class="point"><h3>An honest name</h3><p>A score with no usage in it measures commercial health, not the probability of renewal. So we renamed it.</p></div>
+        <div class="point"><h3>Sentiment stays separate</h3><p>Calls, surveys and support history became their own score, joined to the other two at reporting time and never fed in as an input.</p></div>
+      </div>
 
       <h2><span class="step">03</span>Building it</h2>
 
@@ -63,7 +71,6 @@
         <li><strong>Points, not a black box.</strong> The commercial score is a transparent points scorecard, not a machine-learning model, so a customer success manager can read why an account scored the way it did.</li>
         <li><strong>Validated on history.</strong> Weights were derived from past renewal outcomes and tested against them.</li>
         <li><strong>An override, not an input.</strong> A notice of non-renewal is a precise signal but a rare one. We kept it out of the score and used it as an override that escalates the account directly.</li>
-        <li><strong>A rebuild we chose to do.</strong> The first version looked much stronger than it was, because one input leaked information about the outcome. We stripped it out and rebuilt. Measured accuracy (AUC) went from 0.78 to 0.59. The honest version predicts about as well as usage does. Its value is that it tells you something different, and something you can act on.</li>
       </ul>
 
       <figure class="diagram">
@@ -92,6 +99,21 @@
         </div>
       </figure>
 
+      <h3>A rebuild we chose to do</h3>
+
+      <p>The first version looked much stronger than it was, because one input leaked information about the outcome. We stripped it out and rebuilt. Measured accuracy (AUC) went from 0.78 to 0.59.</p>
+
+      <figure class="diagram chart">
+        <figcaption><b>Fig. 2</b>Measured accuracy (AUC) of the commercial score</figcaption>
+        <div class="bars">
+          <div class="bar-row"><span class="bar-head"><span>First version, with the leaky input</span><b>0.78</b></span><span class="bar-track"><span class="bar" style="width:78%"></span><span class="bar-mark"></span></span></div>
+          <div class="bar-row"><span class="bar-head"><span>Rebuilt, without it</span><b>0.59</b></span><span class="bar-track"><span class="bar bar--key" style="width:59%"></span><span class="bar-mark"></span></span></div>
+        </div>
+        <p class="flow-note">The scale runs from 0 to 1. The dashed line is 0.5, which is no better than a coin flip.</p>
+      </figure>
+
+      <p class="pull">The honest version predicts about as well as usage does. Its value is that it tells you something different, and something you can act on.</p>
+
       <h2><span class="step">04</span>Getting it to the people who use it</h2>
 
       <ul>
@@ -109,11 +131,11 @@
 
       <h2><span class="step">06</span>Honest limitations</h2>
 
-      <ul>
-        <li><strong>Coverage.</strong> Contract fields are well populated for the sales-led book and sparse outside it, so the commercial lens covers accounts with a sales team attached.</li>
-        <li><strong>The override catches few.</strong> A notice of non-renewal is high precision and low recall. It supplements the score. It doesn’t replace it.</li>
-        <li><strong>Two lenses still need a person.</strong> The scores don’t reconcile themselves. Someone has to hold both up in the operating review and make the call.</li>
-      </ul>
+      <dl class="limits limits--3 wide">
+        <div><dt>Coverage</dt><dd>Contract fields are well populated for the sales-led book and sparse outside it, so the commercial lens covers accounts with a sales team attached.</dd></div>
+        <div><dt>The override catches few</dt><dd>A notice of non-renewal is high precision and low recall. It supplements the score. It doesn’t replace it.</dd></div>
+        <div><dt>Two lenses still need a person</dt><dd>The scores don’t reconcile themselves. Someone has to hold both up in the operating review and make the call.</dd></div>
+      </dl>
 
       <h2>Reusable pattern</h2>
       <p class="callout">Orthogonal score design + honesty about blind spots. If two signals answer different questions, don’t force them into one composite until a human reconciles them.</p>

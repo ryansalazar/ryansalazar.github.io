@@ -5,11 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rebuilding the analytics platform — Ryan Feather Salazar</title>
   <meta name="description" content="Moving analytics from Postgres to Snowflake, remodelling from one big table to Data Vault, and taking internal reporting from fifteen minutes to twenty seconds.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Rebuilding the analytics platform — Ryan Feather Salazar">
+  <meta property="og:description" content="Moving analytics from Postgres to Snowflake, remodelling from one big table to Data Vault, and taking internal reporting from fifteen minutes to twenty seconds.">
+  <meta property="og:url" content="https://ryansalazar.github.io/work/analytics-platform.html">
+  <meta property="og:image" content="https://ryansalazar.github.io/og.png?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../styles.css?v=11">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +43,7 @@
     </div>
 
     <article class="article wrap-narrow">
-      <section class="keyfacts" aria-label="At a glance">
+      <section class="keyfacts wide" aria-label="At a glance">
         <p class="keyfacts-label">At a glance</p>
         <dl>
           <div><dt>15 min <i>→</i> 20 s</dt><dd>to load internal reporting, before and after.</dd></div>
@@ -47,12 +55,12 @@
       <p>I owned all analytics here: data modeling, metric definition and insight generation for internal teams, plus the analytics product customers used. All of it ran on Postgres, a database that isn’t built for that kind of query load. Reporting took fifteen minutes to load at minimum, and some critical information wouldn’t load at all. Internal teams were the ones waiting.</p>
 
       <h2><span class="step">02</span>Getting to alignment</h2>
-      <ul>
-        <li><strong>Who.</strong> The CTO, the VPs of Engineering, BizOps and RevOps, Finance and GTM leadership.</li>
-        <li><strong>Cost versus value.</strong> The obvious trade-off. A new warehouse is a real cost and it had to earn it.</li>
-        <li><strong>The harder one.</strong> Critical internal reporting versus customer value. We put customer value first, though the two weren’t mutually exclusive.</li>
-        <li><strong>The team.</strong> 25 people across data engineering, software engineering, data science, analytics and quant.</li>
-      </ul>
+      <div class="points points--2 wide">
+        <div class="point"><h3>Who was in the room</h3><p>The CTO, the VPs of Engineering, BizOps and RevOps, Finance and GTM leadership.</p></div>
+        <div class="point"><h3>Cost versus value</h3><p>The obvious trade-off. A new warehouse is a real cost and it had to earn it.</p></div>
+        <div class="point"><h3>The harder one</h3><p>Critical internal reporting versus customer value. We put customer value first, though the two weren’t mutually exclusive.</p></div>
+        <div class="point"><h3>The team</h3><p>25 people across data engineering, software engineering, data science, analytics and quant.</p></div>
+      </div>
 
       <h2><span class="step">03</span>Building it</h2>
       <ul>
@@ -61,7 +69,7 @@
         <li><strong>The customer product.</strong> Rebuilt and repackaged the customer-facing analytics product, including how it deploys inside the core application.</li>
       </ul>
 
-      <figure class="diagram">
+      <figure class="diagram wide">
         <figcaption><b>Fig. 1</b>Move first, then remodel</figcaption>
         <div class="flow flow--h">
           <div class="flow-node">
@@ -91,6 +99,15 @@
 
       <h2><span class="step">05</span>What changed</h2>
       <p>Internal reporting went from fifteen minutes or more to about twenty seconds. Syncing got more efficient and we could build more bespoke products for customers. It also gave us a platform that could carry something new: <a href="/work/data-products.html">a data product built on the company’s pooled data</a>.</p>
+
+      <figure class="diagram chart">
+        <figcaption><b>Fig. 2</b>Time to load internal reporting, drawn to scale</figcaption>
+        <div class="bars">
+          <div class="bar-row"><span class="bar-head"><span>Before, on Postgres</span><b>15 min</b></span><span class="bar-track"><span class="bar" style="width:100%"></span></span></div>
+          <div class="bar-row"><span class="bar-head"><span>After, on Snowflake and Data Vault</span><b>20 s</b></span><span class="bar-track"><span class="bar bar--key" style="width:2.2%"></span></span></div>
+        </div>
+        <p class="flow-note">Fifteen minutes was the minimum before the move. Twenty seconds is approximate.</p>
+      </figure>
 
       <h2>Reusable pattern</h2>
       <p class="callout">Move first, remodel second. The lift and shift stops the pain. The remodel is what makes the platform worth building on.</p>

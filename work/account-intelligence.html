@@ -5,11 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Telling each seller where to spend time, and why — Ryan Feather Salazar</title>
   <meta name="description" content="Using AI to turn calls, deal context and product signal into account-level focus for enterprise sellers.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Telling each seller where to spend time, and why — Ryan Feather Salazar">
+  <meta property="og:description" content="Using AI to turn calls, deal context and product signal into account-level focus for enterprise sellers.">
+  <meta property="og:url" content="https://ryansalazar.github.io/work/account-intelligence.html">
+  <meta property="og:image" content="https://ryansalazar.github.io/og.png?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../styles.css?v=11">
 </head>
 <body>
   <header class="site-header">
@@ -35,11 +43,11 @@
     </div>
 
     <article class="article wrap-narrow">
-      <section class="keyfacts" aria-label="At a glance">
+      <section class="keyfacts wide" aria-label="At a glance">
         <p class="keyfacts-label">At a glance</p>
         <dl>
-          <div><dt>9,000+</dt><dd>accounts covered by the production engine, refreshed daily for about 300 sellers.</dd></div>
-          <div><dt>~25%</dt><dd>of candidate recommendations withheld by the guardrails in the next-best-action layer.</dd></div>
+          <div><dt>9,000+</dt><dd>accounts covered by the production engine, refreshed daily.</dd></div>
+          <div><dt>~300</dt><dd>sellers whose accounts it covers.</dd></div>
         </dl>
       </section>
 
@@ -51,12 +59,12 @@
 
       <h2><span class="step">02</span>Getting to alignment</h2>
 
-      <ul>
-        <li><strong>Explainable first.</strong> For new product intent there was no conversion history to train a model on. We agreed to ship a transparent weighted score first, explainable and fast, and leave machine learning for later.</li>
-        <li><strong>The right grain.</strong> Recommendations sit at the level of motion and phase, the rep’s job to be done, not the individual task. Going too granular (“call this person Tuesday”) makes you confidently wrong.</li>
-        <li><strong>Vetted with the field.</strong> The first version went to Sales and RevOps for review, and we generated full books of business for strategic reps to react to before building further.</li>
-        <li><strong>Spend follows stability.</strong> The live scoring stage was designed and then deliberately deferred. We didn’t want to scale the cost until the content was stable.</li>
-      </ul>
+      <div class="points points--2 wide">
+        <div class="point"><h3>Explainable first</h3><p>For new product intent there was no conversion history to train a model on. We agreed to ship a transparent weighted score first, explainable and fast, and leave machine learning for later.</p></div>
+        <div class="point"><h3>The right grain</h3><p>Recommendations sit at the level of motion and phase, the rep’s job to be done, not the individual task. Going too granular (“call this person Tuesday”) makes you confidently wrong.</p></div>
+        <div class="point"><h3>Vetted with the field</h3><p>The first version went to Sales and RevOps for review, and we generated full books of business for strategic reps to react to before building further.</p></div>
+        <div class="point"><h3>Spend follows stability</h3><p>The live scoring stage was designed and then deliberately deferred. We didn’t want to scale the cost until the content was stable.</p></div>
+      </div>
 
       <h2><span class="step">03</span>Building it</h2>
 
@@ -68,7 +76,7 @@
         <li><strong>Rules that keep it trustworthy.</strong> Every recommendation cites the signal that fired it. Structured facts are the backbone. The AI-distilled context enriches the story but never, on its own, marks a deal step done. Expansion suggestions come from actual product-fit usage, minus what the account already owns.</li>
       </ul>
 
-      <figure class="diagram">
+      <figure class="diagram wide">
         <figcaption><b>Fig. 1</b>From separate systems to one account view</figcaption>
         <div class="flow flow--h flow--merge">
           <div class="flow-stack">
@@ -108,7 +116,7 @@
 
       <h2><span class="step">05</span>What we heard, and what changed</h2>
 
-      <p>Teams moved from static account lists toward prioritized, explainable focus areas. The production engine ran daily across more than 9,000 accounts for about 300 sellers. In the next-best-action layer, the guardrails withheld about a quarter of candidate recommendations instead of putting them in front of a rep.</p>
+      <p>Teams moved from static account lists toward prioritized, explainable focus areas. The production engine ran daily across more than 9,000 accounts for about 300 sellers. The next-best-action layer on top of it was at pilot stage. Any recommendation that broke one of its hard rules was withheld, so a rep never saw it.</p>
 
       <p>The reps who reviewed it were direct about what was missing, and that feedback shaped the next round.</p>
 
@@ -123,11 +131,11 @@
 
       <h2><span class="step">06</span>Honest limitations</h2>
 
-      <ul>
-        <li><strong>Only as good as the signal.</strong> Where CRM fields are unfilled, the system can’t be specific without guessing. So it stays at the phase level and doesn’t fake precision.</li>
-        <li><strong>Enrichment, not ground truth.</strong> The AI-distilled layer can be stale. Confidence is capped when a recommendation leans only on it.</li>
-        <li><strong>Not a forecast.</strong> It prioritizes and explains. The rep decides.</li>
-      </ul>
+      <dl class="limits limits--3 wide">
+        <div><dt>Only as good as the signal</dt><dd>Where CRM fields are unfilled, the system can’t be specific without guessing. So it stays at the phase level and doesn’t fake precision.</dd></div>
+        <div><dt>Enrichment, not ground truth</dt><dd>The AI-distilled layer can be stale. Confidence is capped when a recommendation leans only on it.</dd></div>
+        <div><dt>Not a forecast</dt><dd>It prioritizes and explains. The rep decides.</dd></div>
+      </dl>
 
       <h2>Reusable pattern</h2>
       <p class="callout">When training data isn’t ready, ship a transparent deterministic engine. Narrative synthesis plus clear thresholds beats a black box no one trusts.</p>

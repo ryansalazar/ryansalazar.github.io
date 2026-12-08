@@ -5,11 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A data product customers paid for — Ryan Feather Salazar</title>
   <meta name="description" content="Turning pooled, de-identified customer data into market benchmarks and ML recommendations inside the app, sold to 20% of customers within six months.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="A data product customers paid for — Ryan Feather Salazar">
+  <meta property="og:description" content="Turning pooled, de-identified customer data into market benchmarks and ML recommendations inside the app, sold to 20% of customers within six months.">
+  <meta property="og:url" content="https://ryansalazar.github.io/work/data-products.html">
+  <meta property="og:image" content="https://ryansalazar.github.io/og.png?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../styles.css?v=11">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +43,7 @@
     </div>
 
     <article class="article wrap-narrow">
-      <section class="keyfacts" aria-label="At a glance">
+      <section class="keyfacts wide" aria-label="At a glance">
         <p class="keyfacts-label">At a glance</p>
         <dl>
           <div><dt>20%</dt><dd>of the customer base bought it within six months of first availability, almost all large enterprise.</dd></div>
@@ -50,18 +58,21 @@
       <ul>
         <li><strong>Who.</strong> The CTO, the VPs of Engineering, BizOps and RevOps, Finance and GTM leadership.</li>
         <li><strong>Design partners first.</strong> We started with a small group of partnered customers. They were consultative. They helped us tweak the presentation and the deliverable.</li>
-        <li><strong>Whose data it is.</strong> Pooled data only works if a customer can’t be picked out of it. We used hashed keys so that de-identification happened at the organization level, not only the user level.</li>
       </ul>
+
+      <p class="pull">Pooled data only works if a customer can’t be picked out of it.</p>
+
+      <p>We used hashed keys so that de-identification happened at the organization level, not only the user level.</p>
 
       <h2><span class="step">03</span>Building it</h2>
-      <ul>
-        <li><strong>Benchmarks.</strong> Industry-wide trends from the pooled data: how cohorts of customers were moving operationally, and what typical industry performance looked like.</li>
-        <li><strong>Recommendations.</strong> An ML model that proposed changes to a commercial real estate portfolio, covering rents, time on market and potential upgrades, with the aim of keeping income continuous.</li>
-        <li><strong>How we checked it.</strong> We evaluated the model mainly on precision and recall, and kept revisiting the critical features.</li>
-        <li><strong>In the app.</strong> The model and the recommendation engine shipped directly into the application.</li>
-      </ul>
+      <div class="points points--2 wide">
+        <div class="point"><h3>Benchmarks</h3><p>Industry-wide trends from the pooled data: how cohorts of customers were moving operationally, and what typical industry performance looked like.</p></div>
+        <div class="point"><h3>Recommendations</h3><p>An ML model that proposed changes to a commercial real estate portfolio, covering rents, time on market and potential upgrades, with the aim of keeping income continuous.</p></div>
+        <div class="point"><h3>How we checked it</h3><p>We evaluated the model mainly on precision and recall, and kept revisiting the critical features.</p></div>
+        <div class="point"><h3>In the app</h3><p>The model and the recommendation engine shipped directly into the application.</p></div>
+      </div>
 
-      <figure class="diagram">
+      <figure class="diagram wide">
         <figcaption><b>Fig. 1</b>From pooled data to a product in the app</figcaption>
         <div class="flow flow--h">
           <div class="flow-node">
@@ -88,17 +99,19 @@
       </figure>
 
       <h2><span class="step">04</span>Getting it to the people who use it</h2>
-      <ul>
-        <li><strong>Design partners.</strong> The first customers saw it as partners and shaped it.</li>
-        <li><strong>Early looks.</strong> From there we used existing customer relationships to give early looks.</li>
-        <li><strong>Its own SKU.</strong> Then full-blown selling as its own product. The whole path, from first partner to SKU, ran over about twelve months.</li>
-      </ul>
+      <ol class="steps wide">
+        <li><h3>Design partners</h3><p>The first customers saw it as partners and shaped it.</p></li>
+        <li><h3>Early looks</h3><p>From there we used existing customer relationships to give early looks.</p></li>
+        <li><h3>Its own SKU</h3><p>Then full-blown selling as its own product. The whole path, from first partner to SKU, ran over about twelve months.</p></li>
+      </ol>
 
       <h2><span class="step">05</span>What changed</h2>
       <p>Within six months of first availability, 20% of the customer base had bought it. Almost all of them were large enterprise.</p>
 
       <h2><span class="step">06</span>Honest limitations</h2>
-      <p>It fit large enterprise. Smaller customers needed a different solution, and I left before that was put in place.</p>
+      <div class="limits limits--solo">
+        <p>It fit large enterprise. Smaller customers needed a different solution, and I left before that was put in place.</p>
+      </div>
 
       <h2>Reusable pattern</h2>
       <p class="callout">The data that runs internal reporting can also be a product. Start with design partners, ship it where customers already work, then sell it.</p>

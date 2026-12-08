@@ -5,11 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>An AI analyst that says when it’s guessing — Ryan Feather Salazar</title>
   <meta name="description" content="Auditing how an AI analytics assistant actually gets its answers, and drawing the guardrails that make it safe to rely on.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="An AI analyst that says when it’s guessing — Ryan Feather Salazar">
+  <meta property="og:description" content="Auditing how an AI analytics assistant actually gets its answers, and drawing the guardrails that make it safe to rely on.">
+  <meta property="og:url" content="https://ryansalazar.github.io/work/natural-language-analytics.html">
+  <meta property="og:image" content="https://ryansalazar.github.io/og.png?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../styles.css?v=11">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +43,7 @@
     </div>
 
     <article class="article wrap-narrow">
-      <section class="keyfacts" aria-label="At a glance">
+      <section class="keyfacts wide" aria-label="At a glance">
         <p class="keyfacts-label">At a glance</p>
         <dl>
           <div><dt>37</dt><dd>queries run by the assistant to answer one question.</dd></div>
@@ -65,14 +73,31 @@
       <ul>
         <li><strong>Semantic layer.</strong> Entities, relationships and metrics defined once on top of the governed data models, with the business rules a model can’t infer and verified question-and-query examples for what people ask most.</li>
         <li><strong>The audit.</strong> I sat in on real sessions with people in the field and pulled the full list of queries the assistant actually ran. A short audit prompt makes it show its work: every query it ran, which approved recipe it used, and whether it invented any logic.</li>
-        <li><strong>What we found.</strong> Inside an approved recipe, the assistant was great. Outside one, it didn’t stop or ask. It quietly made up its own logic and handed back a confident answer nobody had checked. A made-up answer looked exactly as polished as a correct one. In one case it ran 37 queries for a single question, used none of the approved recipes and guessed at the definition. Depending on the guess, the answer swung from 1 account to 71. The safe, pre-built answer already existed. It just didn’t get used.</li>
+      </ul>
+
+      <h3>What we found</h3>
+
+      <p>Inside an approved recipe, the assistant was great. Outside one, it didn’t stop or ask. It quietly made up its own logic and handed back a confident answer nobody had checked.</p>
+
+      <p class="pull">A made-up answer looked exactly as polished as a correct one.</p>
+
+      <p>In one case it ran 37 queries for a single question, used none of the approved recipes and guessed at the definition. Depending on the guess, the answer swung from 1 account to 71. The safe, pre-built answer already existed. It just didn’t get used.</p>
+
+      <figure class="diagram chart">
+        <figcaption><b>Fig. 1</b>One question, 37 queries</figcaption>
+        <div class="units" aria-hidden="true"><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span><span class="unit"></span></div>
+        <p class="legend"><span><span class="unit unit--on"></span>Ran on an approved recipe: <b>0</b></span><span><span class="unit"></span>Ran outside one: <b>37</b></span></p>
+        <p class="flow-note">Depending on the definition it guessed, the answer came back as 1 account or as 71.</p>
+      </figure>
+
+      <ul>
         <li><strong>The takeaway.</strong> This wasn’t the AI being dumb, and it wasn’t user error. Nobody had drawn the guardrails for what to do when there is no approved recipe.</li>
         <li><strong>Two guardrail rules.</strong> Use the approved recipe first and don’t invent logic. Show your work and sanity-check the number.</li>
         <li><strong>An evaluation loop.</strong> Golden questions with known answers, automated scoring and an AI judge. On top of that, a design for catching bad answers from live usage and turning each confirmed one into a permanent test, with a human checkpoint so we aren’t rubber-stamping.</li>
       </ul>
 
-      <figure class="diagram">
-        <figcaption><b>Fig. 1</b>Answers go through the definitions, and get checked</figcaption>
+      <figure class="diagram wide">
+        <figcaption><b>Fig. 2</b>Answers go through the definitions, and get checked</figcaption>
         <div class="flow flow--h">
           <div class="flow-node">
             <span class="flow-k">01 Question</span>
@@ -99,12 +124,12 @@
 
       <p>People use it through the AI assistant they already work in. The work was making that safe to rely on.</p>
 
-      <ul>
-        <li><strong>Say when you’re off-script.</strong> The assistant has to tell the user when it has left the approved path, and label an assumption as an assumption.</li>
-        <li><strong>Fix the biggest trap once.</strong> Matching a customer across systems tripped it up repeatedly. That gets documented once, so it stops being re-guessed every time.</li>
-        <li><strong>Build what people actually ask.</strong> We can’t build a recipe for every question. Tracking how often the assistant goes off-script, plus the feedback users already give, tells us which ones to build next.</li>
-        <li><strong>A readout people can follow.</strong> I wrote the findings up in plain terms: what was done, the problem, two real examples, and recommendations in rough order.</li>
-      </ul>
+      <div class="points points--2 wide">
+        <div class="point"><h3>Say when you’re off-script</h3><p>The assistant has to tell the user when it has left the approved path, and label an assumption as an assumption.</p></div>
+        <div class="point"><h3>Fix the biggest trap once</h3><p>Matching a customer across systems tripped it up repeatedly. That gets documented once, so it stops being re-guessed every time.</p></div>
+        <div class="point"><h3>Build what people actually ask</h3><p>We can’t build a recipe for every question. Tracking how often the assistant goes off-script, plus the feedback users already give, tells us which ones to build next.</p></div>
+        <div class="point"><h3>A readout people can follow</h3><p>I wrote the findings up in plain terms: what was done, the problem, two real examples, and recommendations in rough order.</p></div>
+      </div>
 
       <h2><span class="step">05</span>What changed</h2>
 
@@ -112,11 +137,11 @@
 
       <h2><span class="step">06</span>Honest limitations</h2>
 
-      <ul>
-        <li><strong>“Used the semantic layer” doesn’t mean much.</strong> In two cases the assistant drafted a query from the semantic layer, then ran raw queries directly, so the governed definitions never applied. What matters is the query that actually ran.</li>
-        <li><strong>Some errors aren’t query errors.</strong> One wrong conclusion came from a stale product catalog. The query was clean. No query rule catches that. The reference data has to be kept current.</li>
-        <li><strong>Locking down access isn’t the fix.</strong> The approved recipes need the same access the bad queries used.</li>
-      </ul>
+      <dl class="limits limits--3 wide">
+        <div><dt>“Used the semantic layer” doesn’t mean much</dt><dd>In two cases the assistant drafted a query from the semantic layer, then ran raw queries directly, so the governed definitions never applied. What matters is the query that actually ran.</dd></div>
+        <div><dt>Some errors aren’t query errors</dt><dd>One wrong conclusion came from a stale product catalog. The query was clean. No query rule catches that. The reference data has to be kept current.</dd></div>
+        <div><dt>Locking down access isn’t the fix</dt><dd>The approved recipes need the same access the bad queries used.</dd></div>
+      </dl>
 
       <h2>Reusable pattern</h2>
       <p class="callout">Treat an AI analyst like any other model. Define what right looks like, test against it, and only then widen the audience.</p>

@@ -5,11 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ending the argument about the numbers — Ryan Feather Salazar</title>
   <meta name="description" content="Building a GTM analytics backbone from warehouse models to seller-facing surfaces.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Ending the argument about the numbers — Ryan Feather Salazar">
+  <meta property="og:description" content="Building a GTM analytics backbone from warehouse models to seller-facing surfaces.">
+  <meta property="og:url" content="https://ryansalazar.github.io/work/gtm-engine.html">
+  <meta property="og:image" content="https://ryansalazar.github.io/og.png?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../styles.css?v=11">
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +43,7 @@
     </div>
 
     <article class="article wrap-narrow">
-      <section class="keyfacts" aria-label="At a glance">
+      <section class="keyfacts wide" aria-label="At a glance">
         <p class="keyfacts-label">At a glance</p>
         <dl>
           <div><dt>+6 to 7</dt><dd>customer meetings a month for the heaviest users of the AI seller tools built on this foundation, against light users.</dd></div>
@@ -62,7 +70,7 @@
         <li><strong>End to end.</strong> Curated warehouse models, a semantic layer, reporting surfaces, and delivery into the tools the field already used.</li>
       </ul>
 
-      <figure class="diagram">
+      <figure class="diagram wide">
         <figcaption><b>Fig. 1</b>One delivery unit</figcaption>
         <div class="flow flow--h">
           <div class="flow-node">
@@ -87,27 +95,29 @@
 
       <h2><span class="step">04</span>Getting it to the people who use it</h2>
 
-      <ul>
-        <li><strong>One front door.</strong> Consolidated scattered dashboards into a single analytics interface, with persistent navigation, grouping by business function and filters that carry from page to page.</li>
-        <li><strong>A monthly read.</strong> A GTM magazine covering the critical metrics for pipeline, sales and post-sales, with reviewed AI commentary and links back to the source data.</li>
-        <li><strong>Into the workflow.</strong> Scores and alerts go into the CRM and the customer success platform, so they show up where the work happens.</li>
-        <li><strong>Talk tracks.</strong> Each major release shipped with a plain-language explanation that leadership and operators could repeat.</li>
-      </ul>
+      <div class="points points--2 wide">
+        <div class="point"><h3>One front door</h3><p>Consolidated scattered dashboards into a single analytics interface, with persistent navigation, grouping by business function and filters that carry from page to page.</p></div>
+        <div class="point"><h3>A monthly read</h3><p>A GTM magazine covering the critical metrics for pipeline, sales and post-sales, with reviewed AI commentary and links back to the source data.</p></div>
+        <div class="point"><h3>Into the workflow</h3><p>Scores and alerts go into the CRM and the customer success platform, so they show up where the work happens.</p></div>
+        <div class="point"><h3>Talk tracks</h3><p>Each major release shipped with a plain-language explanation that leadership and operators could repeat.</p></div>
+      </div>
 
       <h2><span class="step">05</span>What changed</h2>
 
       <p>It became a trusted source for GTM planning and operating reviews across the motion: the backbone stakeholders pointed to when definitions or priorities were contested.</p>
 
-      <p>It also became the data foundation for the AI seller tools the company rolled out. Another team built those tools. We built the data underneath them and the measurement of whether they worked. Eight weeks after launch, the sellers who used them most heavily were booking six to seven more customer meetings a month than light users. Before launch all the groups had looked about the same, and non-users stayed flat afterwards. If it had just been a strong quarter, everyone would have risen together.</p>
+      <p>It also became the data foundation for the AI seller tools the company rolled out. Another team built those tools. We built the data underneath them and the measurement of whether they worked. Eight weeks after launch, the sellers who used them most heavily were booking six to seven more customer meetings a month than light users. Before launch all the groups had looked about the same, and non-users stayed flat afterwards.</p>
+
+      <p class="pull">If it had just been a strong quarter, everyone would have risen together.</p>
 
       <h2><span class="step">06</span>Honest limitations</h2>
 
-      <ul>
-        <li><strong>Shadow reporting doesn’t go away.</strong> People still export data and build their own reports. That is usually a requirements problem, not a data problem. It is also a blind spot: when the upstream data changes, their reporting breaks and nobody on the data side saw it coming.</li>
-        <li><strong>The meetings result is early.</strong> It rests on eight weeks of data and it is correlational. Nearly everyone adopted the tools, so there was no clean control group. Win rate, cycle time and deal size were the next things to measure.</li>
-        <li><strong>Pipeline impact is the hardest thing to prove.</strong> End-to-end attribution from this work to pipeline was still the biggest open gap.</li>
-        <li><strong>Priorities move.</strong> Leadership priorities shifted between planning rounds. A recurring cadence helps the team re-sequence. It doesn’t remove the whiplash.</li>
-      </ul>
+      <dl class="limits limits--2 wide">
+        <div><dt>Shadow reporting doesn’t go away</dt><dd>People still export data and build their own reports. That is usually a requirements problem, not a data problem. It is also a blind spot: when the upstream data changes, their reporting breaks and nobody on the data side saw it coming.</dd></div>
+        <div><dt>The meetings result is early</dt><dd>It rests on eight weeks of data and it is correlational. Nearly everyone adopted the tools, so there was no clean control group. Win rate, cycle time and deal size were the next things to measure.</dd></div>
+        <div><dt>Pipeline impact is the hardest thing to prove</dt><dd>End-to-end attribution from this work to pipeline was still the biggest open gap.</dd></div>
+        <div><dt>Priorities move</dt><dd>Leadership priorities shifted between planning rounds. A recurring cadence helps the team re-sequence. It doesn’t remove the whiplash.</dd></div>
+      </dl>
 
       <h2>Reusable pattern</h2>
       <p class="callout">Ship engine → product → talk track as one delivery unit. A perfect model that never reaches the field is unfinished work.</p>
